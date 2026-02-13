@@ -1,0 +1,629 @@
+{
+    "total": 3,
+    "success": 2,
+    "failed": 0,
+    "missing_text": 1,
+    "results": [
+        {
+            "paper_id": "007f8c26d51b3cfd6ca7ca883115459c06902b22",
+            "title": "To ArXiv or not to ArXiv: A Study Quantifying Pros and Cons of Posting Preprints Online",
+            "year": 2022,
+            "citation_count": 15,
+            "authors": [
+                "Charvi Rastogi",
+                "Ivan Stelmakh",
+                "Xinwei Shen",
+                "M. Meilă",
+                "F. Echenique",
+                "Shuchi Chawla",
+                "Nihar B. Shah"
+            ],
+            "sections": {
+                "abstract": "Double-blind conferences have engaged in debates over whether to allow authors to post their papers online on arXiv or elsewhere during the review process. Independently, some authors of research papers face the dilemma of whether to put their papers on arXiv due to its pros and cons. We conduct a study to substantiate this debate and dilemma via quantitative measurements. Specifically, we conducted surveys of reviewers in two top-tier double-blind computer science conferences—ICML 2021 (5361 submissions and 4699 reviewers) and EC 2021 (498 submissions and 190 reviewers). Our three main findings are as follows. First, more than a third of the reviewers self-report searching online for a paper they are assigned to review. Second, conference policies restricting authors from publicising their work on social media or posting preprints before the review process may have only limited effectiveness in maintaining anonymity. Third, outside the review process, we find that preprints from better-ranked institutions experience a very small increase in visibility compared to preprints from other institutions.",
+                "introduction": "Across academic disciplines, peer review is used to decide on the outcome of manuscripts submitted for publication. Single-blind reviewing used to be the predominant method in peer review, where the authors’ identities are revealed to the reviewer in the submitted paper. However, several studies have found various biases in single-blind reviewing. These include bias pertaining to affiliations or fame of authors (Blank, 1991; Sun et al., 2021; Manzoor & Shah, 2021), bias pertaining to gender of authors (Rossiter, 1993; Budden et al., 2008; Knobloch-Westerwick et al., 2013; Roberts & Verhoef, 2016), and others (Link, 1998; Snodgrass, 2006; Tomkins et al., 2017). These works span several fields of science and study the effect of revealing the authors’ identities to the reviewer through both observational studies and randomized control trials. These biases are further exacerbated due to the widespread prevalence of the Matthew effect—rich get richer and poor get poorer—in academia (Merton, 1968; Squazzoni & Claudio, 2012; Thorngate & Chowdhury, 2013). Biases based on authors’ identities in peer review, coupled with the Matthew effect, can have far-reaching consequences on researchers’ career trajectories. As a result, many peer-review processes have moved to double-blind reviewing, where authors’ names and other identifiers are removed from the submitted papers. Ideally, in a double-blind review process, neither the authors nor the reviewers of any papers are aware of each others’ identity. However, a challenge for ensuring that reviews are truly double-blind is the exponential growth in the trend of posting papers online before review (Xie et al., 2021). Increasingly, authors post their preprints on online publishing websites ∗indicates equal contribution. 1 arXiv:2203.17259v4 [cs.DL] 30 Dec 2025 such as arXiv and SSRN and publicize their work on social media platforms. The conventional publication route via peer review is infamously long and time-consuming, and online preprint-publishing venues provide a platform for sharing research with the community usually without delays. Not only does this help science move ahead faster, but it also helps researchers avoid being “scooped”. However, the increase in popularity of making papers publicly available—with author identities—before or during the review process, has led to the dilution of double-blinding in peer review. For instance, the American Economic Association, the flagship journal in economics, dropped double-blinding in their reviewing process citing its limited effectiveness in maintaining anonymity. The availability of preprints online presents a challenge in double-blind reviewing, which could lead to biased evaluations for papers based on their authors’ identities, similar to single-blind reviewing. This dilution has led several double-blind peer-review venues to debate whether authors should be allowed to post their submissions on the Internet, before or during the review process. For instance, top-tier machine learning conferences such as NeurIPS and ICML do not prohibit posting online. On the other hand, the Association of Computational Linguistics (ACL) had introduced a policy in 2018 (repealed in January 2024) for its conferences in which authors were prohibited from posting their papers on the Internet starting a month before the paper submission deadline till the end of the review process. The Conference on Computer Vision and Pattern Recognition (CVPR) has banned the advertisement of submissions on social media platforms for the same time period, since 2021. Some venues are stricter, for example, the IEEE Communication Letters and IEEE International Conference on Computer Communications (INFOCOMM) disallows posting preprints to online publishing venues before acceptance. Independently, authors who perceive they may be at a disadvantage in the review process if their identity is revealed face a dilemma regarding posting their work online. On one hand, if they post preprints online, they are at risk of de-anonymization in the review process, if their reviewer searches for their paper online. Past research suggests that if such de-anonymization happens, reviewers may get biased by the author identity, with the bias being especially harmful for authors from less prestigious organizations. On the other hand, if they choose to not post their papers online before the review process, they stand to lose out on viewership and publicity for their papers. It is thus important to quantify the consequences of posting preprints online to (i) enable an evidence- based debate over conference policies, and (ii) help authors make informed decisions about posting preprints online. In our work, we conduct a large-scale survey-based study in conjunction with the review process of two top-tier publication venues in computer science that have double-blind reviewing: the 2021 International Conference on Machine Learning (ICML 2021) and the 2021 ACM Conference on Econo",
+                "methods": null,
+                "results": null,
+                "conclusion": null
+            },
+            "key_findings": [],
+            "analysis_status": "success",
+            "text_path": "data/extracted\\007f8c26d51b3cfd6ca7ca883115459c06902b22_To ArXiv or not to ArXiv_ A Study Quantifying Pros and Cons of Posting Preprints Online.txt",
+            "stats": {
+                "characters": 69504,
+                "words": 10557,
+                "sentences": 584,
+                "avg_word_length": 5.03,
+                "avg_sentence_length": 18.08,
+                "type_token_ratio": 0.158,
+                "flesch_reading_ease": 42.33,
+                "flesch_kincaid_grade": 11.85,
+                "top_terms": [
+                    [
+                        "review",
+                        112
+                    ],
+                    [
+                        "online",
+                        106
+                    ],
+                    [
+                        "papers",
+                        98
+                    ],
+                    [
+                        "visibility",
+                        79
+                    ],
+                    [
+                        "reviewers",
+                        70
+                    ],
+                    [
+                        "icml",
+                        67
+                    ],
+                    [
+                        "authors",
+                        66
+                    ],
+                    [
+                        "process",
+                        63
+                    ],
+                    [
+                        "survey",
+                        60
+                    ],
+                    [
+                        "preprints",
+                        54
+                    ],
+                    [
+                        "posted",
+                        54
+                    ],
+                    [
+                        "rank",
+                        53
+                    ],
+                    [
+                        "posting",
+                        49
+                    ],
+                    [
+                        "arxiv",
+                        42
+                    ],
+                    [
+                        "peer",
+                        40
+                    ]
+                ],
+                "top_bigrams": [
+                    [
+                        "review process",
+                        61
+                    ],
+                    [
+                        "peer review",
+                        37
+                    ],
+                    [
+                        "posted online",
+                        34
+                    ],
+                    [
+                        "double blind",
+                        26
+                    ],
+                    [
+                        "preprints online",
+                        25
+                    ]
+                ],
+                "top_trigrams": [
+                    [
+                        "posting preprints online",
+                        16
+                    ],
+                    [
+                        "papers posted online",
+                        12
+                    ],
+                    [
+                        "online review process",
+                        11
+                    ],
+                    [
+                        "double blind reviewing",
+                        8
+                    ],
+                    [
+                        "posted online review",
+                        8
+                    ]
+                ],
+                "noun_phrases": [
+                    "review process",
+                    "peer review",
+                    "posted online",
+                    "double blind",
+                    "preprints online"
+                ]
+            },
+            "domain_terms": [
+                "review",
+                "online",
+                "papers",
+                "visibility",
+                "reviewers",
+                "icml",
+                "authors",
+                "process",
+                "survey",
+                "preprints"
+            ]
+        },
+        {
+            "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+            "title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+            "year": 2023,
+            "citation_count": 16,
+            "authors": [
+                "Albin Soutif-Cormerais",
+                "Antonio Carta",
+                "Joost van de Weijer"
+            ],
+            "sections": {
+                "abstract": "Neural networks are very effective when trained on large datasets for a large number of iterations. However, when they are trained on non-stationary streams of data and in an online fashion, their performance is reduced (1) by the online setup, which limits the availability of data, (2) due to catastrophic forgetting because of the non-stationary nature of the data. Furthermore, several recent works (Caccia et al., 2022; Lange et al., 2023) showed that replay methods used in continual learning suffer from the stability gap, encountered when evaluating the model continually (rather than only on task boundaries). In this article, we study the effect of model ensembling as a way to improve performance and stability in online continual learning. We notice that naively ensembling models coming from a variety of training tasks increases the performance in online continual learning con- siderably. Starting from this observation, and drawing inspirations from semi-supervised learning ensembling methods, we use a lightweight temporal ensemble that computes the exponential moving average of the weights (EMA) at test time, and show that it can drastically increase the performance and stability when used in combination with several methods from the literature.",
+                "introduction": "Learning neural networks with backpropagation has been proven capable of good generalization properties even when using overparametrized networks (Krizhevsky et al., 2017). However, these good learning properties mainly occur when the data is provided in an independant and identically distributed manner. When learning on a stream which distribution varies over time, neural networks are known to suffer from catastrophic forgetting (McCloskey & Cohen, 1989; Goodfellow et al., 2014; Kirkpatrick et al., 2017), and tend to forget knowledge acquired in previous learning tasks. The field of continual learning aims to address this problem. Generally, incremental learning separates the learning into distinct tasks (identified by a task-ID) that are encountered sequentially by the agent. A variety of settings have been introduced in continual learning in order to evaluate several aspects of the continual learning agent; task- incremental learning (De Lange et al., 2021; van de Ven & Tolias, 2018), and class-incremental learning (Masana et al., 2022; Belouadah et al., 2021) are among the most popular. In this paper, we focus on the more challenging class-incremental setting, where the learner does not have access to the task-ID at inference time. Model Ensembling, or the aggregation of predictions coming from different models, is a well studied and popular topic, both in the academic literature and in practical applications (Hansen & Salamon, 1990; Perrone & Cooper, 1995; Dietterich, 2000). It is known to improve performance compared to using a single model. The success of ensembling methods has been found to depend on the functional diversity of the members and the efficiency of the resulting ensemble between them (Goodfellow et al., 2016; Wortsman et al., 2021). In continual learning, the model learns the data task by task, being exposed to one task at a time. Therefore, models at different timesteps represent a functionally diverse set of models, each one locally adapted to the current task. Such functional diversity can be exploited by ensembling techniques. In Figure 1, we show ensembling results on two continual learning benchmarks. Here we apply a temporal ensemble of twenty models (chosen from a large number of models saved along the training trajectory). We can observe that ensembling leads to a significant performance improvement (over 40% on both datasets), and that whenever we increase the number of tasks covered by the ensemble, gains improve. Therefore, in this article, we investigate the use of ensembles for continual learning and provide empirical results that show their benefit for continual learning settings. Importantly, we show that when using a practical and memory efficient ensembling method similar or even better results can be obtained. Evaluation of continually learned agents typically occurs after learning a task. Recently, another way of evaluating has been proposed, coined continual evaluation (Caccia et al., 2022; Lange et al., 2023) or anytime inference (Koh et al., 1 arXiv:2306.16817v2 [cs.LG] 3 Jul 2023 Published at 2nd Conference on Lifelong Learning Agents (CoLLAs), 2023 Figure 1: Relative accuracy gains (multiplicative in %), compared to the worst performing ensemble, when naively ensembling 20 models coming from different learning tasks on Split-Cifar100 (Left) and Split-MiniImagenet (Right) for two online continual learning methods, classical replay ER and asymmetric cross entropy loss ER-ACE. Results are reported as a function of number of covered tasks which is defined as the number of tasks from which the ensembled models originate. The graph shows that diversity of the ensemble is important. 2022). It aims to evaluate the agent’s performance at any moment during learning. In this setting, Lange et al. (2023) find that continual learning agents suffer from the stability gap, where the performance on previous tasks decreases drastically at the start of learning a new task, before returning to normal when continuing training of the new task. This behavior is problematic in many real-world applications where the agent must be applied for inference while it is learning (i.e. for financial market forecasting, or online monitoring tasks). Ensembles can provide improved stability, as they can reduce the variance of the predictions and provide a more robust prediction. By combining multiple models, the errors of one model can be compensated for by the other models in the ensemble, leading to more stable performance. Lastly, it is known that in class incremental learning, even when using replay, the network is prone to suffer from the task-recency bias, which is a prediction bias towards classes belonging to the last task. This phenomenon has been studied and tackled in many works (Belouadah & Popescu, 2019; Wu et al., 2019; Hou et al., 2019). Ensembling models biased towards different tasks has the potential to reduce the bias compared to the single models; we will analyse this in this ",
+                "methods": null,
+                "results": "Datasets. We perform experiments on 3 datasets. Cifar-10 is a 10-class dataset that contains 60000 images of size 32 by 32 and 3 color channels (Krizhevsky, 2009). Cifar-100 has the same image dimensions and number of images but with 100 classes. Mini-Imagenet (Vinyals et al., 2016) is a 100-class version of ImageNet (Russakovsky et al., 2015), that contains 60000 images which are rescaled to 84 by 84. We split these datasets into 5, 20 and 20 tasks respectively, each containing a mutually exclusive set of classes. Scenario. We present results in the online class-incremental setting. When continual evaluation is performed, we evaluate after each unique mini-batch. All the compared methods are using a replay buffer, with a fixed memory size of 1000 exemplars for Cifar-10, 2000 exemplars for Cifar-100 and 10000 for Mini-Imagenet (as in (Caccia et al., 2022)). Each training mini-batch is formed out of half of exemplars from previous tasks and half from the current task. Methods. We compare the performance of five replay methods. ER-ACE (Caccia et al., 2022), MIR (Aljundi et al., 2019a), RAR (Zhang et al., 2022), DER (Buzzega et al., 2020) are described in Section 2.1, while ER (Chaudhry 1These parameters are not the one we use in the main results of Section 6 (we use λ = 0.99). For a discussion on hyperparameter choices, refer to Section A.1 6 Published at 2nd Conference on Lifelong Learning Agents (CoLLAs), 2023 Figure 2: Validation accuracy on task 1 data (Left), Average Anytime Accuracy AAAt (Middle) and WC-ACCt (Right) for ER-ACE and its EMA augmented version on Split-Cifar100, using 2000 memory. Mean and standard deviation are computed over 6 runs. et al., 2019) is the vanilla replay baseline. We display their performance along with the one of their EMA augmented version on the studied datasets. Additionally, we report the results of an i.i.d reference method that is allowed the same memory and computational budget as the compared methods, but for which the data arrives in an independent and identically distributed manner (in contrast to the continual learning manner where data arrives split by split). Since some of the methods included in the comparison make use of input transformations (RAR), we also include the results of the i.i.dw/tr reference method, which uses the same input transformations. Training and Implementation Details. For all datasets we use a slim version of Resnet-18 as done in (Lopez-Paz & Ranzato, 2017) and perform 3 passes per mini-batch using Stochastic Gradient Descent with a learning rate of 0.1, and batch size of 32. We run each experiment for six seeds and report the mean and standard deviation. For DER, we stick to the parameters used in the original paper for CIFAR10 (α = 0.1 and β = 0.5). For the EMA ensemble, we chose a momentum parameter of λ = 0.99. More details on the choice of this parameter can be found in the Appendix Section A.1. We make use of the Avalanche framework (Lomonaco et al., 2021) for all experiments. We make the code available at: https://github.com/AlbinSou/online_ema. Metrics. For every method, we report the final average accuracy but also the continual evaluation metrics described in Section 3.2, that we computed on a held out validation set after training on each new mini-batch. The validation dataset contains 5% of the total training data. We report both AAATfinal and WC-ACCTfinal in the tables, where Tfinal is the last training iteration. We also report WC-ACCt at every iteration in the figures. The final value of the RAG metric that we define in Equation 4 is reported in percent. Note that we do not make use of this validation data to tune hyperparameters but just to compute the continual evaluation metrics. 6 RESULTS On Split-Cifar10 the EMA ensemble offers consistent improvements across all methods (see Table 3), especially for RAR, where it offers a 4.3% improvement in final average accuracy. We hypothesise that the gains of EMA are smaller than on Split-Cifar100 and Split-MiniImagenet because in that case the EMA ensemble weights cover less tasks than in the case of the other two datasets (5 tasks but the same number of training iterations than Split-Cifar100). Nevertheless, the stability metrics are greatly improved also for this dataset. On Split-Cifar100 (See Table 3) the EMA ensemble offers considerable improvements for ER, RAR, DER and MIR (from 4.0-7.8%). The improvements are less consequent for ER-ACE, but still important (2.5%). We hypotesize that the smaller gain is due to the smaller task-recency bias of ER-ACE. This is illustrated in Figure 2 and Figure 3. In these two figures on the left, we see that the performance of RAR on task 1 data drops instantly after learning task 1, which means it has been traded for accuracy on task 2, it suffers from the task-recency bias. Whereas for ER-ACE, the performance on task 1 does not drop as much after learning task 1, thus the gap with the EMA augmented version is not as important. This is also",
+                "conclusion": "We investigate the effect of employing temporal ensembling methods, such as EMA, in online continual learning. This direction is particularly interesting because of the distinctive nature of this combination. In online continual learning, temporal ensembles offer the potential to combine models from various training tasks, leading to novel dynamics that cannot be achieved in classical offline learning, where every model ensemble is trained on the same distribution. In the experiments, we show that temporal ensembles can greatly improve continual learning performance and stability. To circumvent the increased memory requirements for the usage of ensembles, we propose to use a memory efficient ensembling solution for online continual learning. We report results using this method in combination with other state- of-the-art methods and conclude that this method consistently increases the final performance and overall stability of several replay methods, closing in on the performance that can be reached in the i.i.d setting. Most surprisingly, we do this without affecting the training process but just by ensembling models from the training trajectory. We hope that this work inspires the design of more robust ensembling methods for continual learning. In particular, it would be important to find a similarly efficient method that allows to decorrelate the number of training iteration from the number of tasks, since it could then be applied for arbitrary number of iterations per task while similarly covering as many previous tasks as possible. Another future direction could focus on impacting the training using such kind of ensembles, for instance by combining it with distillation 4. Acknowledgements: We acknowledge the support of the Grant PID2019-104174GB-I00 funded by MCIN/AEI/ 10.13039/501100011033 and Grant PID2021-128178OB-I00 funded by MCIN/AEI/ 10.13039/501100011033 and by ERDF A way of making Europe, Ram´on y Cajal fellowship Grant RYC2019-027020-I funded by MCIN/AEI/ 4We provide comments about the application of distillation in combination with EMA model in the Appendix (Section A.4). 10 Published at 2nd Conference on Lifelong Learning Agents (CoLLAs), 2023 10.13039/501100011033 and by ERDF A way of making Europe, and the CERCA Programme of Generalitat de Catalunya. Antonio Carta was partially supported by the H2020 project TAILOR (952215) Connectivity Fund."
+            },
+            "key_findings": [
+                "temporal ensembles can greatly improve continual learning performance and stability.",
+                "in classical offline learning, where every model ensemble is trained on the same distribution.",
+                "ensembling results on two continual learning benchmarks.",
+                "when using a practical and memory efficient\nensembling method similar or even better results can be obtained.",
+                "naively ensembling checkpoints from different continual learning tasks yields strong perfor-\nmance gains for online continual learning."
+            ],
+            "analysis_status": "success",
+            "text_path": "data/extracted\\cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0_Improving Online Continual Learning Performance and Stability with Temporal Ensembles.txt",
+            "stats": {
+                "characters": 66879,
+                "words": 9886,
+                "sentences": 550,
+                "avg_word_length": 4.99,
+                "avg_sentence_length": 17.97,
+                "type_token_ratio": 0.182,
+                "flesch_reading_ease": 43.63,
+                "flesch_kincaid_grade": 11.64,
+                "top_terms": [
+                    [
+                        "learning",
+                        168
+                    ],
+                    [
+                        "task",
+                        95
+                    ],
+                    [
+                        "continual",
+                        83
+                    ],
+                    [
+                        "accuracy",
+                        66
+                    ],
+                    [
+                        "ensemble",
+                        62
+                    ],
+                    [
+                        "training",
+                        55
+                    ],
+                    [
+                        "split",
+                        54
+                    ],
+                    [
+                        "tasks",
+                        53
+                    ],
+                    [
+                        "performance",
+                        49
+                    ],
+                    [
+                        "online",
+                        39
+                    ],
+                    [
+                        "ensembling",
+                        37
+                    ],
+                    [
+                        "average",
+                        35
+                    ],
+                    [
+                        "memory",
+                        34
+                    ],
+                    [
+                        "conference",
+                        30
+                    ],
+                    [
+                        "stability",
+                        26
+                    ]
+                ],
+                "top_bigrams": [
+                    [
+                        "continual learning",
+                        67
+                    ],
+                    [
+                        "online continual",
+                        24
+                    ],
+                    [
+                        "lifelong learning",
+                        20
+                    ],
+                    [
+                        "learning agents",
+                        19
+                    ],
+                    [
+                        "published conference",
+                        18
+                    ]
+                ],
+                "top_trigrams": [
+                    [
+                        "online continual learning",
+                        24
+                    ],
+                    [
+                        "published conference lifelong",
+                        18
+                    ],
+                    [
+                        "conference lifelong learning",
+                        18
+                    ],
+                    [
+                        "lifelong learning agents",
+                        18
+                    ],
+                    [
+                        "learning agents collas",
+                        18
+                    ]
+                ],
+                "noun_phrases": [
+                    "continual learning",
+                    "online continual",
+                    "online continual learning",
+                    "lifelong learning",
+                    "learning agents"
+                ]
+            },
+            "domain_terms": [
+                "learning",
+                "task",
+                "continual",
+                "accuracy",
+                "ensemble",
+                "training",
+                "split",
+                "tasks",
+                "performance",
+                "online"
+            ]
+        },
+        {
+            "paper_id": "4102860df9a7e8b6449bd678a472b5a8f8d70ca7",
+            "title": "Social Studies and Geography Teacher Candidates' Views on Coronavirus (COVID 19) and Online Education Process",
+            "year": 2020,
+            "citation_count": 14,
+            "authors": [
+                "Tuğba Cevriye Ozkaral",
+                "Recep Bozyiğit"
+            ],
+            "sections": {},
+            "key_findings": [],
+            "analysis_status": "missing_text",
+            "analysis_error": "Text file not found"
+        }
+    ],
+    "cross_paper_analysis": {
+        "papers_analyzed": 2,
+        "common_themes": {
+            "common_terms": [
+                [
+                    "learning",
+                    168
+                ],
+                [
+                    "online",
+                    145
+                ],
+                [
+                    "review",
+                    112
+                ],
+                [
+                    "papers",
+                    98
+                ],
+                [
+                    "task",
+                    95
+                ],
+                [
+                    "continual",
+                    83
+                ],
+                [
+                    "visibility",
+                    79
+                ],
+                [
+                    "reviewers",
+                    70
+                ],
+                [
+                    "icml",
+                    67
+                ],
+                [
+                    "authors",
+                    66
+                ],
+                [
+                    "accuracy",
+                    66
+                ],
+                [
+                    "process",
+                    63
+                ],
+                [
+                    "ensemble",
+                    62
+                ],
+                [
+                    "survey",
+                    60
+                ],
+                [
+                    "training",
+                    55
+                ],
+                [
+                    "preprints",
+                    54
+                ],
+                [
+                    "posted",
+                    54
+                ],
+                [
+                    "split",
+                    54
+                ],
+                [
+                    "rank",
+                    53
+                ],
+                [
+                    "tasks",
+                    53
+                ]
+            ],
+            "common_phrases": [
+                [
+                    "continual learning",
+                    67
+                ],
+                [
+                    "review process",
+                    61
+                ],
+                [
+                    "peer review",
+                    37
+                ],
+                [
+                    "posted online",
+                    34
+                ],
+                [
+                    "double blind",
+                    26
+                ],
+                [
+                    "preprints online",
+                    25
+                ],
+                [
+                    "online continual",
+                    24
+                ],
+                [
+                    "online continual learning",
+                    24
+                ],
+                [
+                    "lifelong learning",
+                    20
+                ],
+                [
+                    "learning agents",
+                    19
+                ],
+                [
+                    "published conference",
+                    18
+                ],
+                [
+                    "published conference lifelong",
+                    18
+                ],
+                [
+                    "conference lifelong learning",
+                    18
+                ],
+                [
+                    "lifelong learning agents",
+                    18
+                ],
+                [
+                    "learning agents collas",
+                    18
+                ]
+            ],
+            "methodology_terms": [
+                [
+                    "learning",
+                    168
+                ],
+                [
+                    "accuracy",
+                    66
+                ],
+                [
+                    "training",
+                    55
+                ]
+            ],
+            "theme_coverage": 29
+        },
+        "methodology_comparison": {
+            "papers": [
+                {
+                    "paper_id": "007f8c26d51b3cfd6ca7ca883115459c06902b22",
+                    "title": "To ArXiv or not to ArXiv: A Study Quantifying Pros and Cons of Posting Preprints Online",
+                    "has_methods_section": false,
+                    "methods_length": 0,
+                    "uses_deep_learning": false,
+                    "uses_transformer": false,
+                    "uses_cnn": false,
+                    "uses_rnn": false,
+                    "is_supervised": false,
+                    "is_unsupervised": false,
+                    "uses_pretrained": false
+                },
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "has_methods_section": false,
+                    "methods_length": 0,
+                    "uses_deep_learning": false,
+                    "uses_transformer": false,
+                    "uses_cnn": false,
+                    "uses_rnn": false,
+                    "is_supervised": false,
+                    "is_unsupervised": false,
+                    "uses_pretrained": false
+                }
+            ],
+            "summary": {
+                "total_papers": 2,
+                "with_methods_section": 0,
+                "using_deep_learning": 0,
+                "using_transformer": 0,
+                "using_cnn": 0,
+                "using_rnn": 0,
+                "using_pretrained": 0
+            }
+        },
+        "findings_synthesis": {
+            "total_findings": 5,
+            "findings_by_paper": {
+                "007f8c26d51b3cfd6ca7ca883115459c06902b22": {
+                    "title": "To ArXiv or not to ArXiv: A Study Quantifying Pros and Cons of Posting Preprints Online",
+                    "findings": [],
+                    "count": 0
+                },
+                "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0": {
+                    "title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "findings": [
+                        "temporal ensembles can greatly improve continual learning performance and stability.",
+                        "in classical offline learning, where every model ensemble is trained on the same distribution.",
+                        "ensembling results on two continual learning benchmarks.",
+                        "when using a practical and memory efficient\nensembling method similar or even better results can be obtained.",
+                        "naively ensembling checkpoints from different continual learning tasks yields strong perfor-\nmance gains for online continual learning."
+                    ],
+                    "count": 5
+                }
+            },
+            "performance_findings": [
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "temporal ensembles can greatly improve continual learning performance and stability."
+                }
+            ],
+            "methodology_findings": [
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "in classical offline learning, where every model ensemble is trained on the same distribution."
+                },
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "when using a practical and memory efficient\nensembling method similar or even better results can be obtained."
+                }
+            ],
+            "contribution_findings": [],
+            "all_findings": [
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "temporal ensembles can greatly improve continual learning performance and stability."
+                },
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "in classical offline learning, where every model ensemble is trained on the same distribution."
+                },
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "ensembling results on two continual learning benchmarks."
+                },
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "when using a practical and memory efficient\nensembling method similar or even better results can be obtained."
+                },
+                {
+                    "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+                    "paper_title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+                    "finding": "naively ensembling checkpoints from different continual learning tasks yields strong perfor-\nmance gains for online continual learning."
+                }
+            ]
+        },
+        "research_gaps": [
+            "Potential gap: Limited exploration of transformer-based approaches in this domain.",
+            "Potential gap: Transfer learning and pretrained models underutilized."
+        ],
+        "temporal_distribution": {
+            "2022": 1,
+            "2023": 1
+        },
+        "citation_statistics": {
+            "average": 15.5,
+            "max": 16,
+            "min": 15,
+            "total": 31
+        }
+    }
+}

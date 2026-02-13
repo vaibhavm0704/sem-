@@ -1,0 +1,763 @@
+{
+    "topic": "online studies",
+    "timestamp": "2026-02-13T11:04:25.828855",
+    "papers_found": 50,
+    "papers_with_pdf": 32,
+    "papers": [
+        {
+            "title": "To ArXiv or not to ArXiv: A Study Quantifying Pros and Cons of Posting Preprints Online",
+            "abstract": "Double-blind conferences have engaged in debates over whether to allow authors to post their papers online on arXiv or elsewhere during the review process. Independently, some authors of research papers face the dilemma of whether to put their papers on arXiv due to its pros and cons. We conduct a study to substantiate this debate and dilemma via quantitative measurements. Specifically, we conducted surveys of reviewers in two top-tier double-blind computer science conferences -- ICML 2021 (5361 submissions and 4699 reviewers) and EC 2021 (498 submissions and 190 reviewers). Our three main findings are as follows. First, more than a third of the reviewers self-report searching online for a paper they are assigned to review. Second, conference policies restricting authors from publicising their work on social media or posting preprints before the review process may have only limited effectiveness in maintaining anonymity. Third, outside the review process, we find that preprints from better-ranked institutions experience a very small increase in visibility compared to preprints from other institutions.",
+            "authors": [
+                "Charvi Rastogi",
+                "Ivan Stelmakh",
+                "Xinwei Shen",
+                "M. Meilă",
+                "F. Echenique",
+                "Shuchi Chawla",
+                "Nihar B. Shah"
+            ],
+            "year": 2022,
+            "citation_count": 15,
+            "influential_citation_count": 0,
+            "paper_id": "007f8c26d51b3cfd6ca7ca883115459c06902b22",
+            "url": "https://www.semanticscholar.org/paper/007f8c26d51b3cfd6ca7ca883115459c06902b22",
+            "pdf_url": "http://arxiv.org/pdf/2203.17259",
+            "publication_date": "2022-03-31T00:00:00",
+            "venue": "arXiv.org",
+            "publication_types": [
+                "JournalArticle",
+                "Review"
+            ],
+            "external_ids": {
+                "ArXiv": "2203.17259",
+                "DBLP": "journals/corr/abs-2203-17259",
+                "DOI": "10.48550/arXiv.2203.17259",
+                "CorpusId": 247839500
+            },
+            "pdf_available": true,
+            "ranking_score": 0.6783,
+            "score_breakdown": {
+                "relevance": 0.8,
+                "recency": 0.64,
+                "citations": 0.4013,
+                "author_score": 0.6,
+                "pdf_available": 1.0,
+                "total": 0.6783
+            },
+            "rank": 18
+        },
+        {
+            "title": "Improving Online Continual Learning Performance and Stability with Temporal Ensembles",
+            "abstract": "Neural networks are very effective when trained on large datasets for a large number of iterations. However, when they are trained on non-stationary streams of data and in an online fashion, their performance is reduced (1) by the online setup, which limits the availability of data, (2) due to catastrophic forgetting because of the non-stationary nature of the data. Furthermore, several recent works (Caccia et al., 2022; Lange et al., 2023) arXiv:2205.13452 showed that replay methods used in continual learning suffer from the stability gap, encountered when evaluating the model continually (rather than only on task boundaries). In this article, we study the effect of model ensembling as a way to improve performance and stability in online continual learning. We notice that naively ensembling models coming from a variety of training tasks increases the performance in online continual learning considerably. Starting from this observation, and drawing inspirations from semi-supervised learning ensembling methods, we use a lightweight temporal ensemble that computes the exponential moving average of the weights (EMA) at test time, and show that it can drastically increase the performance and stability when used in combination with several methods from the literature.",
+            "authors": [
+                "Albin Soutif-Cormerais",
+                "Antonio Carta",
+                "Joost van de Weijer"
+            ],
+            "year": 2023,
+            "citation_count": 16,
+            "influential_citation_count": 1,
+            "paper_id": "cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+            "url": "https://www.semanticscholar.org/paper/cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0",
+            "pdf_url": "http://arxiv.org/pdf/2306.16817",
+            "publication_date": "2023-06-29T00:00:00",
+            "venue": "CoLLAs",
+            "publication_types": [
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "DBLP": "conf/collas/Soutif-Cormerais23",
+                "ArXiv": "2306.16817",
+                "DOI": "10.48550/arXiv.2306.16817",
+                "CorpusId": 259287214
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7035,
+            "score_breakdown": {
+                "relevance": 0.8,
+                "recency": 0.73,
+                "citations": 0.4101,
+                "author_score": 0.65,
+                "pdf_available": 1.0,
+                "total": 0.7035
+            },
+            "rank": 15
+        },
+        {
+            "title": "Developing and Designing Open Border Teacher Education Programs: Case Studies in Online Higher Education",
+            "abstract": "Online classes in teacher education are becoming more common in higher education in the United States as universities realize that the same outcomes can be achieved without requiring preservice and in-service teachers to enter a physical classroom. This provides savings to both the student and university and fosters broader access to higher education and teacher education. In this series of case studies, we highlight both practical and innovative approaches as we analyze and discuss our experiences building and implementing online teacher education programs. We describe three new online programs on the west coast of the United States: a master’s degree in teaching in Cali-fornia, a reading endorsement program in Oregon, and a credential program in special education in Washington State. We discuss the initial program outcomes and the lessons learned to help guide teacher educators, administrators, and researchers in institutes of higher education. We culminate with five general recommendations for those considering program change or creation.",
+            "authors": [
+                "L. Duesbery",
+                "Sara Frizelle",
+                "Todd Twyman",
+                "Jason M. Naranjo",
+                "Karren M. Timmermans"
+            ],
+            "year": 2019,
+            "citation_count": 10,
+            "influential_citation_count": 1,
+            "paper_id": "c8c2d5e69e89e5c6161e00dfb4bde2c490627511",
+            "url": "https://www.semanticscholar.org/paper/c8c2d5e69e89e5c6161e00dfb4bde2c490627511",
+            "pdf_url": "https://doi.org/10.9743/jeo.2019.16.1.2",
+            "publication_date": "2019-01-01T00:00:00",
+            "venue": "Journal of Educators Online",
+            "publication_types": null,
+            "external_ids": {
+                "MAG": "2914547906",
+                "DOI": "10.9743/JEO.2019.16.1.2",
+                "CorpusId": 86695497
+            },
+            "pdf_available": true,
+            "ranking_score": 0.6758,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.37,
+                "citations": 0.3471,
+                "author_score": 0.65,
+                "pdf_available": 1.0,
+                "total": 0.6758
+            },
+            "rank": 20
+        },
+        {
+            "title": "The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles",
+            "abstract": "Despite growing interest in Open Access (OA) to scholarly literature, there is an unmet need for large-scale, up-to-date, and reproducible studies assessing the prevalence and characteristics of OA. We address this need using oaDOI, an open online service that determines OA status for 67 million articles. We use three samples, each of 100,000 articles, to investigate OA in three populations: (1) all journal articles assigned a Crossref DOI, (2) recent journal articles indexed in Web of Science, and (3) articles viewed by users of Unpaywall, an open-source browser extension that lets users find OA articles using oaDOI. We estimate that at least 28% of the scholarly literature is OA (19M in total) and that this proportion is growing, driven particularly by growth in Gold and Hybrid. The most recent year analyzed (2015) also has the highest percentage of OA (45%). Because of this growth, and the fact that readers disproportionately access newer articles, we find that Unpaywall users encounter OA quite frequently: 47% of articles they view are OA. Notably, the most common mechanism for OA is not Gold, Green, or Hybrid OA, but rather an under-discussed category we dub Bronze: articles made free-to-read on the publisher website, without an explicit Open license. We also examine the citation impact of OA articles, corroborating the so-called open-access citation advantage: accounting for age and discipline, OA articles receive 18% more citations than average, an effect driven primarily by Green and Hybrid OA. We encourage further research using the free oaDOI service, as a way to inform OA policy and practice.",
+            "authors": [
+                "Heather A. Piwowar",
+                "Jason Priem",
+                "V. Larivière",
+                "Juan Pablo Alperin",
+                "Lisa Matthias",
+                "B. Norlander",
+                "Ashley Farley",
+                "Jevin D. West",
+                "S. Haustein"
+            ],
+            "year": 2018,
+            "citation_count": 1021,
+            "influential_citation_count": 70,
+            "paper_id": "c2fccee04fd91439096a80972659dd764e9c0e2d",
+            "url": "https://www.semanticscholar.org/paper/c2fccee04fd91439096a80972659dd764e9c0e2d",
+            "pdf_url": "https://peerj.com/articles/4375.pdf",
+            "publication_date": "2018-02-13T00:00:00",
+            "venue": "PeerJ",
+            "publication_types": [
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "PubMedCentral": "5815332",
+                "MAG": "3003267280",
+                "DOI": "10.7717/peerj.4375",
+                "CorpusId": 79563844,
+                "PubMed": "29456894"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.676,
+            "score_breakdown": {
+                "relevance": 0.4,
+                "recency": 0.28,
+                "citations": 1.0,
+                "author_score": 1.0,
+                "pdf_available": 1.0,
+                "total": 0.676
+            },
+            "rank": 19
+        },
+        {
+            "title": "ClinEpiDB: an open-access clinical epidemiology database resource encouraging online exploration of complex studies",
+            "abstract": "The concept of open data has been gaining traction as a mechanism to increase data use, ensure that data are preserved over time, and accelerate discovery. While epidemiology data sets are increasingly deposited in databases and repositories, barriers to access still remain. ClinEpiDB was constructed as an open-access online resource for clinical and epidemiologic studies by leveraging the extensive web toolkit and infrastructure of the Eukaryotic Pathogen Database Resources (EuPathDB; a collection of databases covering 170+ eukaryotic pathogens, relevant related species, and select hosts) combined with a unified semantic web framework. Here we present an intuitive point-and-click website that allows users to visualize and subset data directly in the ClinEpiDB browser and immediately explore potential associations. Supporting study documentation aids contextualization, and data can be downloaded for advanced analyses. By facilitating access and interrogation of high-quality, large-scale data sets, ClinEpiDB aims to spur collaboration and discovery that improves global health.",
+            "authors": [
+                "Emmanuel Ruhamyankaka",
+                "B. Brunk",
+                "G. Dorsey",
+                "O. Harb",
+                "Danica A Helb",
+                "John Judkins",
+                "J. Kissinger",
+                "B. Lindsay",
+                "D. Roos",
+                "E. J. San",
+                "C. Stoeckert",
+                "Jie Zheng",
+                "S. Tomko"
+            ],
+            "year": 2019,
+            "citation_count": 16,
+            "influential_citation_count": 0,
+            "paper_id": "f1b4bcf159e4ccfd2a3230fd01b0e08c7594fe4f",
+            "url": "https://www.semanticscholar.org/paper/f1b4bcf159e4ccfd2a3230fd01b0e08c7594fe4f",
+            "pdf_url": "https://gatesopenresearch.org/articles/3-1661/v2/pdf",
+            "publication_date": "2019-11-25T00:00:00",
+            "venue": "Gates Open Research",
+            "publication_types": [
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "MAG": "2989615244",
+                "PubMedCentral": "6993508",
+                "DOI": "10.12688/gatesopenres.13087.2",
+                "CorpusId": 219575278,
+                "PubMed": "32047873"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.6865,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.37,
+                "citations": 0.4101,
+                "author_score": 0.6,
+                "pdf_available": 1.0,
+                "total": 0.6865
+            },
+            "rank": 17
+        },
+        {
+            "title": "Social Studies and Geography Teacher Candidates' Views on Coronavirus (COVID 19) and Online Education Process",
+            "abstract": "The novel coronavirus, COVID-19 was declared as a global pandemic by the World Health Organization (WHO), and following the rapid increase in the number of cases diagnosed with COVID-19 in Turkey, all universities started to carry out formal theoretical courses using online education methods. It is important to take undergraduate students' thoughts about this process into consideration, together with how they perceive the process and their thoughts about online education. The purpose of taking such thoughts in to consideration is to improve online education processes from the perspective of the student stakeholder and to improve the quality of online education if this epidemic gets longer. The aim of this study is to determine the views of Social Studies and Geography teacher candidates about COVID-19 and online education processes. To do so, a qualitative research method was used. The research working group, in the school year 2019-2020, were those studying to be Social Studies and Geography teachers at a Faculty of Education in a Turkish university. A total of 37 teacher candidates participated in the study and a questionnaire consisting of open-ended questions developed by the researcher was used to obtain their views. A content analysis process was used to analyse the data. According to the findings from the study, teacher candidates stated they were more affected by this process because they were in their final year of study. They explained the reason for this situation as being related to their internship being incomplete and their dreams of graduation being negatively affected. Furthermore, the lack of adequate internet access and connection problems experienced amongst the teacher-candidates had a negative impact on their experience of online education procesess. Therefore, according to the views of teacher-candidates. the process of considering the services, systems and infrastructure offered by the university needs to occur for effective online education processes to be developed. For example, providing training to Faculty members and providing facilities such as computers to minimize technical problems and solve problems related to lack of access. It is recommended that universities should improve their infrastructure and plan to train lecturers and teachers for online education processes. To do so will benefit both the experience of, and minimize concerns about, online education processes.",
+            "authors": [
+                "Tuğba Cevriye Ozkaral",
+                "Recep Bozyiğit"
+            ],
+            "year": 2020,
+            "citation_count": 14,
+            "influential_citation_count": 0,
+            "paper_id": "4102860df9a7e8b6449bd678a472b5a8f8d70ca7",
+            "url": "https://www.semanticscholar.org/paper/4102860df9a7e8b6449bd678a472b5a8f8d70ca7",
+            "pdf_url": "https://dergipark.org.tr/en/download/article-file/1270355",
+            "publication_date": "2020-08-31T00:00:00",
+            "venue": "Review of international geographical education online",
+            "publication_types": null,
+            "external_ids": {
+                "MAG": "3081888156",
+                "DOI": "10.33403/rigeo.756757",
+                "CorpusId": 225199187
+            },
+            "pdf_available": true,
+            "ranking_score": 0.69,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.46,
+                "citations": 0.392,
+                "author_score": 0.5,
+                "pdf_available": 1.0,
+                "total": 0.69
+            },
+            "rank": 16
+        },
+        {
+            "title": "Large language models in healthcare: from a systematic review on medical examinations to a comparative analysis on fundamentals of robotic surgery online test",
+            "abstract": "Large language models (LLMs) have the intrinsic potential to acquire medical knowledge. Several studies assessing LLMs on medical examinations have been published. However, there is no reported evidence on tests related to robot-assisted surgery. The aims of this study were to perform the first systematic review of LLMs on medical examinations and to establish whether ChatGPT, GPT-4, and Bard can pass the Fundamentals of Robotic Surgery (FRS) didactic test. A literature search was performed on PubMed, Web of Science, Scopus, and arXiv following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) approach. A total of 45 studies were analyzed. GPT-4 passed several national qualifying examinations with questions in English, Chinese, and Japanese using zero-shot and few-shot learning. Med-PaLM 2 obtained similar scores on the United States Medical Licensing Examination with more refined prompt engineering techniques. Five different 2023 releases of ChatGPT, one of GPT-4, and one of Bard were tested on FRS. Seven attempts were performed with each release. The pass score was 79.5%. ChatGPT achieved a mean score of 64.6%, 65.6%, 75.0%, 78.9%, and 72.7% respectively from the first to the fifth tested release on FRS vs 91.5% of GPT-4 and 79.5% of Bard. GPT-4 outperformed ChatGPT and Bard in all corresponding attempts with a statistically significant difference for ChatGPT (p < 0.001), but not Bard (p = 0.002). Our findings agree with other studies included in this systematic review. We highlighted the potential and challenges of LLMs to transform the education of healthcare professionals in the different stages of learning, by assisting teachers in the preparation of teaching contents, and trainees in the acquisition of knowledge, up to becoming an assessment framework of leaners.",
+            "authors": [
+                "Andrea Moglia",
+                "Konstantinos Georgiou",
+                "Pietro Cerveri",
+                "Luca T. Mainardi",
+                "Richard M. Satava",
+                "A. Cuschieri"
+            ],
+            "year": 2024,
+            "citation_count": 14,
+            "influential_citation_count": 0,
+            "paper_id": "08aac7e1cc698177b1f86c7314e039c44482bfc4",
+            "url": "https://www.semanticscholar.org/paper/08aac7e1cc698177b1f86c7314e039c44482bfc4",
+            "pdf_url": "https://doi.org/10.1007/s10462-024-10849-5",
+            "publication_date": "2024-08-06T00:00:00",
+            "venue": "Artificial Intelligence Review",
+            "publication_types": [
+                "JournalArticle",
+                "Review"
+            ],
+            "external_ids": {
+                "DBLP": "journals/air/MogliaGCMSC24",
+                "DOI": "10.1007/s10462-024-10849-5",
+                "CorpusId": 271775082
+            },
+            "pdf_available": true,
+            "ranking_score": 0.712,
+            "score_breakdown": {
+                "relevance": 0.8,
+                "recency": 0.82,
+                "citations": 0.392,
+                "author_score": 0.6,
+                "pdf_available": 1.0,
+                "total": 0.712
+            },
+            "rank": 14
+        },
+        {
+            "title": "COVID-19 and online education: Digital inequality and other dilemmas of rural students in accessing online education during the pandemic",
+            "abstract": "It is widely assumed among academicians that the COVID-19 pandemic has negative implications for the education of school students. However, institutions tried to balance that limitation by using online education, and there exist some inequalities among students. Most of the studies conducted during COVID-19 on online education focused on urban school students and their access to online education. In particular, rural school students and their online education remain an open question. Twenty in-depth interviews with rural student respondents determine the fundamental problems and challenge the rural school students’ face in online education during the COVID-19 pandemic lockdown. The study identifies six major problems of rural students: inadequate technology, unacquainted academic atmosphere, digital disconnect, physical well-being, the distractions inherent with the medium, and digital illiteracy. The identified constraints draw inferences to a critical concept in online learning that is digital inequality. Digital inequality refers to the disparity in the access, distribution of technology, information because of various socio-economic and cultural factors. The study also discusses the suggestions of rural students regarding the betterment of online education. The recommendations from the rural students include providing appropriate technological infrastructure, facilitating technical assistance and providing a convenient academic atmosphere. The suggestions are pointing towards the idea of digital inclusion that is vital in online education. Digital inclusion is defined as the ability of individuals or groups of people to access and use information and communication technologies. It is not only about access in a broader sense the opportunities of using innovative hardware and software technology, content and services, getting proper digital literacy pieces of training and the effective use of these services. The findings of the study will help to bridge the disparities in online education. These findings will help the academic community to identify the needs of rural children. It will help build infrastructure for online learning and give extensive support to the school children of rural communities. These findings are also vital for the communication scholars as the disparity in the distribution of information and knowledge is a prime concern for them.",
+            "authors": [
+                "M. Srinivasan",
+                "J. D",
+                "S. R."
+            ],
+            "year": 2021,
+            "citation_count": 23,
+            "influential_citation_count": 0,
+            "paper_id": "0521e2f6be1c32371610d6bec190925af446e565",
+            "url": "https://www.semanticscholar.org/paper/0521e2f6be1c32371610d6bec190925af446e565",
+            "pdf_url": "https://doi.org/10.30547/worldofmedia.4.2021.2",
+            "publication_date": "2021-12-01T00:00:00",
+            "venue": "World of Media Journal of Russian Media and Journalism Studies",
+            "publication_types": null,
+            "external_ids": {
+                "DOI": "10.30547/worldofmedia.4.2021.2",
+                "CorpusId": 245555134
+            },
+            "pdf_available": true,
+            "ranking_score": 0.735,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.55,
+                "citations": 0.46,
+                "author_score": 0.6,
+                "pdf_available": 1.0,
+                "total": 0.735
+            },
+            "rank": 13
+        },
+        {
+            "title": "Sharing online clinical notes with patients: implications for nocebo effects and health equity",
+            "abstract": "Patients in around 20 countries worldwide are now offered online access to at least some of their medical records. Access includes test results, medication lists, referral information, and/or the very words written by clinicians (so-called ‘open notes’). In this paper, I discuss the possibility of one unintended negative consequence of patient access to their clinical notes—the potential to increase ‘nocebo effects’. A growing body of research shows that nocebo effects arise by engaging perceptual and cognitive processes that influence negative expectancies, and as a consequence, adverse health effects. Studies show that increased awareness about the side effects of medications, the framing of information and the socioemotional context of care can increase the risk of nocebo effects. Connecting research into the nocebo effect with open notes provides preliminary support for the hypothesis that patient access to clinical notes might be a forum for facilitating unwanted nocebo effects. Furthermore, current findings indicate that we might expect to see systematic differences in how nocebo effects are experienced among different patient populations. The ethical implications of the tension between transparency and the potential for harm are discussed, with an emphasis on what open notes might mean for justice and equity in clinical care for a range of already marginalised patient populations. I argue that to resolve these challenges does not thereby justify ‘closed notes’, and conclude with suggestions for how health systems and clinicians might adapt to this innovation to reduce the risk of potential nocebo effects arising via this novel route.",
+            "authors": [
+                "Charlotte R Blease"
+            ],
+            "year": 2022,
+            "citation_count": 22,
+            "influential_citation_count": 1,
+            "paper_id": "2b1fc65bac773fa1024313530c1fad1b6c7dd769",
+            "url": "https://www.semanticscholar.org/paper/2b1fc65bac773fa1024313530c1fad1b6c7dd769",
+            "pdf_url": "https://jme.bmj.com/content/medethics/early/2022/08/02/jme-2022-108413.full.pdf",
+            "publication_date": "2022-08-02T00:00:00",
+            "venue": "Journal of Medical Ethics",
+            "publication_types": [
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "DOI": "10.1136/jme-2022-108413",
+                "CorpusId": 251275190,
+                "PubMed": "35918134"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7365,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.64,
+                "citations": 0.4538,
+                "author_score": 0.45,
+                "pdf_available": 1.0,
+                "total": 0.7365
+            },
+            "rank": 12
+        },
+        {
+            "title": "Benefits of Massive Open Online Course Participation: Deductive Thematic Analysis",
+            "abstract": "Background Massive open online courses (MOOCs), as originally conceived, promised to provide educational access to anyone with an internet connection. However, the expansiveness of MOOC education has been found to be somewhat limited. Nonetheless, leading universities continue to offer MOOCs, including many in the health sciences, on a number of private platforms. Therefore, research on online education must include thorough understanding of the role of MOOCs. To date, studies on MOOC participants have focused mainly on learners’ assessment of the course. It is known that MOOCs are not reaching the universal audiences that were predicted, and much knowledge has been gained about learners’ perceptions of MOOCs. However, there is little scholarship on what learners themselves gain from participating in MOOCs. Objective As MOOC development persists and expands, scholars and developers should be made aware of the role of MOOCs in education by examining what these courses do offer their participants. The objective of this qualitative synthesis of a set of MOOC evaluation studies was to explore outcomes for MOOC learners, that is, how the learners themselves benefit from participating in MOOCs. Methods To explore MOOC learners’ outcomes, we conducted a qualitative synthesis in the form of a deductive thematic analysis, aggregating findings from 17 individual studies selected from an existing systematic review of MOOC evaluation methods. We structured our inquiry using the Kirkpatrick model, considering Kirkpatrick levels 2, 3, and 4 as potential themes in our analysis. Results Our analysis identified six types of Kirkpatrick outcomes in 17 studies. Five of these outcomes (learning/general knowledge, skills, attitudes, confidence, and commitment) fit into Kirkpatrick Level 2, while Kirkpatrick Level 3 outcomes concerning behavior/application were seen in four studies. Two additional themes were identified outside of the Kirkpatrick framework: culture and identity outcomes and affective/emotional outcomes. Kirkpatrick Level 4 was not represented among the outcomes we examined. Conclusions Our findings point to some gains from MOOCs. While we can expect MOOCs to persist, how learners benefit from the experience of participating in MOOCs remains unclear.",
+            "authors": [
+                "E. Blum",
+                "T. Stenfors",
+                "Per J. Palmgren"
+            ],
+            "year": 2020,
+            "citation_count": 36,
+            "influential_citation_count": 1,
+            "paper_id": "5212bac42ddd290eb9ca270cb8bdc41bc01f0046",
+            "url": "https://www.semanticscholar.org/paper/5212bac42ddd290eb9ca270cb8bdc41bc01f0046",
+            "pdf_url": "https://www.jmir.org/2020/7/e17318/PDF",
+            "publication_date": "2020-07-01T00:00:00",
+            "venue": "Journal of Medical Internet Research",
+            "publication_types": [
+                "JournalArticle",
+                "Review"
+            ],
+            "external_ids": {
+                "PubMedCentral": "7381083",
+                "MAG": "3012993720",
+                "DOI": "10.2196/17318",
+                "CorpusId": 220586256,
+                "PubMed": "32672680"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7377,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.46,
+                "citations": 0.5227,
+                "author_score": 0.65,
+                "pdf_available": 1.0,
+                "total": 0.7377
+            },
+            "rank": 11
+        },
+        {
+            "title": "Message patterns of online gender-based humor, discriminatory practices, biases, stereotyping, and disempowering tools through discourse analysis",
+            "abstract": "This study explored the message patterns of gender-based humor in social media in different layers of discriminatory practices against certain genders, language biases against women and LGBT including elements of stereotyping and disempowering tools against the personal images of subordinate genders. This research used discourse analysis based on the mapped-out online posts and comments of the fourteen (14) profiles of individuals and extracted their important testimonies based on the collected online gender-based humor to elicit the message patterns. Gender-based humor online enhanced the language use in creating messages that express biases towards women and the LGBT. Humor has both implicit and explicit messages that stereotype women and LGBT as weak and slow. These senses of humor also disempower the women and LGBT’s personal images as groups who are easily dominated or are cowards. As asserted, gender-based humor posed a threat to community as it highlights hierarchy-enhancing social roles. Gender-based humor in social media appeared as a mainstreamed form of social differentiation.",
+            "authors": [
+                "Jason V. Chavez",
+                "Daisy D. Lamorinas",
+                "Collin C. Ceneciro"
+            ],
+            "year": 2023,
+            "citation_count": 45,
+            "influential_citation_count": 2,
+            "paper_id": "70a47debb36fead8af10d968699ad79f7bbd4db7",
+            "url": "https://www.semanticscholar.org/paper/70a47debb36fead8af10d968699ad79f7bbd4db7",
+            "pdf_url": "https://fls.acad-pub.com/index.php/FLS/article/download/1535/1024",
+            "publication_date": "2023-07-19T00:00:00",
+            "venue": "Forum for Linguistic Studies",
+            "publication_types": [
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "DOI": "10.59400/fls.v5i2.1535",
+                "CorpusId": 260756031
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7446,
+            "score_breakdown": {
+                "relevance": 0.8,
+                "recency": 0.73,
+                "citations": 0.5542,
+                "author_score": 0.7,
+                "pdf_available": 1.0,
+                "total": 0.7446
+            },
+            "rank": 10
+        },
+        {
+            "title": "A Meta-Analysis of Self-Regulated Learning Interventions Studies on Learning Outcomes in Online and Blended Environments",
+            "abstract": "Self-regulated learning intervention studies influence students’ learning outcomes in online and blended environments.  Reviewing the national literature about self-regulated learning strategies, studies have indicated both significant and insignificant effects on learning outcomes in online and blended environments. The aim of this study is to calculate the common effect size of empirical studies conducted out between 2017-2022 that investigated the effect of self-regulated learning strategies on learning outcomes in online and blended environments, and to determine whether the common effect size shows a significant difference in terms of course type, self-regulated learning strategy type, school level, and learning context. A meta-analytical review method was employed to combine the outcome of independent empirical studies. The studies included in this review were collected from Scopus, IEEE Explore, and ERIC databases.  A total of 15 studies included in this study. Cohen’s d coefficient was calculated for the effect size in this study. As the heterogeneity among the effect sizes of the studies was high (Q > χ2, p < .05), the common effect size was calculated in accordance with the random effects model. As a result of the meta-analysis, it was determined that self-regulated learning strategies had a “moderate” effect (Q= 0.65) on learning outcomes in online and blended environments. Moreover, the calculated common effect size showed no significant difference according to the type of self-regulated learning strategy, course type, school level, and learning context. \n  \n ",
+            "authors": [
+                "Mochamad Guntur",
+                "Y. Purnomo"
+            ],
+            "year": 2024,
+            "citation_count": 12,
+            "influential_citation_count": 0,
+            "paper_id": "42989d9dc5e05cad7f3c741c7636b8db3b2e8b7a",
+            "url": "https://www.semanticscholar.org/paper/42989d9dc5e05cad7f3c741c7636b8db3b2e8b7a",
+            "pdf_url": "https://doi.org/10.24059/olj.v28i3.4025",
+            "publication_date": "2024-09-01T00:00:00",
+            "venue": "Online Learning",
+            "publication_types": [
+                "JournalArticle",
+                "Review"
+            ],
+            "external_ids": {
+                "DOI": "10.24059/olj.v28i3.4025",
+                "CorpusId": 272340628
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7568,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.82,
+                "citations": 0.3713,
+                "author_score": 0.5,
+                "pdf_available": 1.0,
+                "total": 0.7568
+            },
+            "rank": 9
+        },
+        {
+            "title": "Digital Gaps Influencing the Online Learning of Rural Students in Secondary Education: A Systematic Review",
+            "abstract": "The digital gaps that were amplified due to the COVID-19 pandemic deepened more in vulnerable areas in different parts of the world. The present work aims to analyze the study of digital gaps that influence online learning of students from rural areas in secondary education, based on a systematic review of the literature. It was developed using the PRISMA methodology, the scientific information was retrieved from the Web of Science and ERIC databases in a period of three months. In the searches it was taken as inclusion criteria; open access, year of publication 2017 - 2021, English and Spanish language, rural secondary education level and exclusion; articles whose studies were carried out in higher education, in specific areas, related to research policies, evaluation, studies before 2017 and articles from systematic reviews. The results and findings emphasize that digital literacy levels are scarce and limited in terms of the skills developed by students and teachers to achieve digital competencies, in addition to restricted access due to technological, economic, and coverage gaps of families. The conclusions are aimed at strengthening urgent educational policies in addition to the integration of the school curriculum.",
+            "authors": [
+                "Virginia A. Samane-Cutipa",
+                "na M. Quispe-Quispe",
+                "Fabiola Talavera-Mendoza",
+                "Cesar H. Limaymanta"
+            ],
+            "year": 2022,
+            "citation_count": 23,
+            "influential_citation_count": 1,
+            "paper_id": "c1cf5c455eb2a603479cf7e7c851c8cea07907d2",
+            "url": "https://www.semanticscholar.org/paper/c1cf5c455eb2a603479cf7e7c851c8cea07907d2",
+            "pdf_url": "http://www.ijiet.org/vol12/1671-IJIET-4050.pdf",
+            "publication_date": null,
+            "venue": "International Journal of Information and Education Technology",
+            "publication_types": [
+                "Review"
+            ],
+            "external_ids": {
+                "DOI": "10.18178/ijiet.2022.12.7.1671",
+                "CorpusId": 249077227
+            },
+            "pdf_available": true,
+            "ranking_score": 0.758,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.64,
+                "citations": 0.46,
+                "author_score": 0.65,
+                "pdf_available": 1.0,
+                "total": 0.758
+            },
+            "rank": 8
+        },
+        {
+            "title": "A Systematic Review of Studies Exploring Help-Seeking Strategies in Online Learning Environments",
+            "abstract": "Adaptive help-seeking as a learning strategy can influence learners' learning outcomes. Learners in online learning environments need more self-regulation and especially more help-seeking strategies. A systematic review was conducted to explore help-seeking strategies in online learning environments. A search on help-seeking strategies in online environments in Educational Research Information Center (ERIC) and PsycInfo yielded 36 peer-reviewed articles that met the inclusion criteria for this study. Karabenick and Knapp’s categories of help-seeking (formal help-seeking, informal help-seeking, instrumental activities, lowering performance aspirations, and altering goals) were used to review the strategies employed by students in online learning. The results show that there is an extreme lack of research on learners’ psychological decision-making process when they lower performance aspirations or alter their goals. Moreover, most studies focus on the learners’ formal and informal help-seeking behaviors in online settings. Since much research has been limited to small case studies that are not always generalizable, future studies are encouraged to include more instructional contexts and personal variables like gender, age, educational background, and mastery of computer skills. To avoid biases that may occur in self-reporting studies, recommendations are made for future studies that use more subjective methods to trace their actual help-seeking behaviors.",
+            "authors": [
+                "Fan Yang",
+                "Jill E. Stefaniak"
+            ],
+            "year": 2023,
+            "citation_count": 23,
+            "influential_citation_count": 0,
+            "paper_id": "7159c1d3ee325a0e66191abaf93648fae610ec25",
+            "url": "https://www.semanticscholar.org/paper/7159c1d3ee325a0e66191abaf93648fae610ec25",
+            "pdf_url": "https://olj.onlinelearningconsortium.org/index.php/olj/article/download/3400/1238",
+            "publication_date": "2023-03-01T00:00:00",
+            "venue": "Online Learning",
+            "publication_types": [
+                "Review"
+            ],
+            "external_ids": {
+                "DOI": "10.24059/olj.v27i1.3400",
+                "CorpusId": 257576580
+            },
+            "pdf_available": true,
+            "ranking_score": 0.761,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.73,
+                "citations": 0.46,
+                "author_score": 0.5,
+                "pdf_available": 1.0,
+                "total": 0.761
+            },
+            "rank": 7
+        },
+        {
+            "title": "Massive Open Online Courses for Health Worker Education in Low- and Middle-Income Countries: A Scoping Review",
+            "abstract": "Background Massive Open Online Courses (MOOCs) have the potential to improve access to quality education for health care workers (HCWs) globally. Although studies have reported on the use of MOOCs in low- and middle-income countries (LMICs), our understanding of the scope of their utilization or access barriers and facilitators for this cohort is limited. We conducted a scoping review to map published peer-reviewed literature on MOOCs for HCW education in LMICs. We systematically searched four academic databases (Scopus, Web of Science, PubMed, ERIC) and Google Scholar, and undertook a two-stage screening process. The analysis included studies that reported on MOOCs relevant to HCWs' education accessed by HCWs based in LMICs. Results The search identified 1,317 studies with 39 studies included in the analysis, representing 40 MOOCs accessed in over 90 LMICs. We found that MOOCs covered a wide range of HCWs' including nurses, midwives, physicians, dentists, psychologists, and other workers from the broader health care sector, mainly at a post-graduate level. Dominant topics covered by the MOOCs included infectious diseases and epidemic response, treatment and prevention of non-communicable diseases, communication techniques and patient interaction, as well as research practice. Time contribution and internet connection were recognized barriers to MOOC completion, whilst deadlines, email reminders, graphical design of the MOOC, and blended learning modes facilitated uptake and completion. MOOCs were predominantly taught in English (20%), French (12.5%), Spanish (7.5%) and Portuguese (7.5%). Overall, evaluation outcomes were positive and focused on completion rate, learner gain, and student satisfaction. Conclusion We conclude that MOOCs can be an adequate tool to support HCWs' education in LMICs and may be particularly suited for supporting knowledge and understanding. Heterogeneous reporting of MOOC characteristics and lack of cohort-specific reporting limits our ability to evaluate MOOCs at a broader scale; we make suggestions on how standardized reporting may offset this problem. Further research should focus on the impact of learning through MOOCs, as well as on the work of HCWs and the apparent lack of courses covering the key causes of diseases in LMICs. This will result in increased understanding of the extent to which MOOCs can be utilized in this context.",
+            "authors": [
+                "Jessica Nieder",
+                "Patricia Nayna Schwerdtle",
+                "R. Sauerborn",
+                "Sandra Barteit"
+            ],
+            "year": 2022,
+            "citation_count": 29,
+            "influential_citation_count": 1,
+            "paper_id": "d34ed5ae58b5d19953391f694e669033215f32c4",
+            "url": "https://www.semanticscholar.org/paper/d34ed5ae58b5d19953391f694e669033215f32c4",
+            "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2022.891987/pdf",
+            "publication_date": "2022-07-12T00:00:00",
+            "venue": "Frontiers in Public Health",
+            "publication_types": [
+                "Review"
+            ],
+            "external_ids": {
+                "PubMedCentral": "9315291",
+                "DOI": "10.3389/fpubh.2022.891987",
+                "CorpusId": 250431059,
+                "PubMed": "35903395"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7661,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.64,
+                "citations": 0.4923,
+                "author_score": 0.65,
+                "pdf_available": 1.0,
+                "total": 0.7661
+            },
+            "rank": 6
+        },
+        {
+            "title": "LDtrait: An Online Tool for Identifying Published Phenotype Associations in Linkage Disequilibrium",
+            "abstract": "The new GWAS search tool LDtrait will expedite discovery of shared genetic components underlying seemingly unrelated diseases and may offer novel insights into cancer research. Genome-wide association studies (GWAS) have identified thousands of germline susceptibility loci associated with risk for cancer as well as a wide range of other traits and diseases. An interest of many investigators is identifying traits or diseases that share common susceptibility loci. We developed LDtrait (https://ldlink.nci.nih.gov/?tab=ldtrait) as an open access web tool for finding germline variation associated with multiple traits. LDtrait searches the NHGRI-EBI GWAS Catalog to identify susceptibility loci in linkage disequilibrium (LD) with a user-provided list of query variants. Options allow for modifying LD thresholds, calculating LD from a diverse set of reference populations, and downloading annotated variant lists. Results from example query searches highlight the utility of LDtrait in uncovering cross-trait associations for cancer risk and other traits. LDtrait accelerates etiologic understanding of cancer genetics by rapidly identifying genetic similarities with other traits or diseases. Significance: The new GWAS search tool LDtrait will expedite discovery of shared genetic components underlying seemingly unrelated diseases and may offer novel insights into cancer research.",
+            "authors": [
+                "Shu-Hong Lin",
+                "Derek W. Brown",
+                "M. Machiela"
+            ],
+            "year": 2020,
+            "citation_count": 164,
+            "influential_citation_count": 12,
+            "paper_id": "577b4d79423fe85cb341b6dab34f1dca1531383a",
+            "url": "https://www.semanticscholar.org/paper/577b4d79423fe85cb341b6dab34f1dca1531383a",
+            "pdf_url": "https://cancerres.aacrjournals.org/content/canres/80/16/3443.full.pdf",
+            "publication_date": "2020-06-30T00:00:00",
+            "venue": "Cancer Research",
+            "publication_types": [
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "MAG": "3040220357",
+                "DOI": "10.1158/0008-5472.can-20-0985",
+                "CorpusId": 220285135,
+                "PubMed": "32606005"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.7668,
+            "score_breakdown": {
+                "relevance": 0.8,
+                "recency": 0.46,
+                "citations": 0.7391,
+                "author_score": 1.0,
+                "pdf_available": 1.0,
+                "total": 0.7668
+            },
+            "rank": 5
+        },
+        {
+            "title": "Online Assessment in Higher Education: A Systematic Review",
+            "abstract": "Online assessment is defined as a systematic method of gathering information about a learner and learning processes to draw inferences about the learner’s dispositions. Online assessments provide opportunities for meaningful feedback and interactive support for learners as well as possible influences on the engagement of learners and learning outcomes. The purpose of this systematic literature review is to identify and synthesize original research studies focusing on online assessments in higher education. Out of an initial set of 4,290 publications, a final sample of 114 key publications was identified, according to predefined inclusion criteria. The synthesis yielded four main categories of online assessment modes: peer, teacher, automated, and self-assessment. The synthesis of findings supports the assumption that online assessments have promising potential in supporting and improving online learning processes and outcomes. A summary of success factors for implementing online assessments includes instructional support as well as clear-defined assessment criteria. Future research may focus on online assessments harnessing formative and summative data from stakeholders and learning environments to facilitate learning processes in real-time and help decision-makers to improve learning environments, i.e., analytics-",
+            "authors": [
+                "Joana Heil",
+                "Dirk Ifenthaler"
+            ],
+            "year": 2023,
+            "citation_count": 68,
+            "influential_citation_count": 2,
+            "paper_id": "4b1d5c494510d9ad2bcf6e298e8bd668243c98a4",
+            "url": "https://www.semanticscholar.org/paper/4b1d5c494510d9ad2bcf6e298e8bd668243c98a4",
+            "pdf_url": "https://olj.onlinelearningconsortium.org/index.php/olj/article/download/3398/1241",
+            "publication_date": "2023-03-01T00:00:00",
+            "venue": "Online Learning",
+            "publication_types": [
+                "Review"
+            ],
+            "external_ids": {
+                "DOI": "10.24059/olj.v27i1.3398",
+                "CorpusId": 257575077
+            },
+            "pdf_available": true,
+            "ranking_score": 0.8092,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.73,
+                "citations": 0.6129,
+                "author_score": 0.6,
+                "pdf_available": 1.0,
+                "total": 0.8092
+            },
+            "rank": 4
+        },
+        {
+            "title": "The Perceptions of Primary School Teachers of Online Learning during the COVID-19 Pandemic Period: A Case Study in Indonesia",
+            "abstract": "This study explores the perceptions of primary school teachers of online learning in a program developed in Indonesia called School from Home during the COVID-19 Pandemic. Data were collected through surveys and semi-structured interviews with 67 class teachers in primary schools. Data analysis used thematic analysis of qualitative data. The analysis results found four main themes, namely, instructional strategies, challenges, support, and motivation of teachers. This research contributes to the literature of online collaborative learning between teachers, parents, and schools that impact student success. Broadly, the success of online learning in Indonesia during the COVID-19 Pandemic was determined by the readiness of technology in line with the national humanist curriculum, support and collaboration from all stakeholders, including government, schools, teachers, parents and the community.",
+            "authors": [
+                "Rasmitadila Rasmitadila",
+                "Rusi Rusmiati Aliyyah",
+                "R. Rachmadtullah",
+                "Achmad Samsudin",
+                "E. Syaodih",
+                "Muhammad Nurtanto",
+                "A. Tambunan"
+            ],
+            "year": 2020,
+            "citation_count": 938,
+            "influential_citation_count": 67,
+            "paper_id": "c6728999ca890f788007abe7fa3825ffe8cc2a9d",
+            "url": "https://www.semanticscholar.org/paper/c6728999ca890f788007abe7fa3825ffe8cc2a9d",
+            "pdf_url": "https://www.ejecs.org/index.php/JECS/article/download/388/pdf",
+            "publication_date": "2020-07-11T00:00:00",
+            "venue": "Journal of ethnic and cultural studies",
+            "publication_types": [
+                "Review"
+            ],
+            "external_ids": {
+                "MAG": "3039868574",
+                "DOI": "10.29333/ejecs/388",
+                "CorpusId": 225589535
+            },
+            "pdf_available": true,
+            "ranking_score": 0.8297,
+            "score_breakdown": {
+                "relevance": 0.8,
+                "recency": 0.46,
+                "citations": 0.9907,
+                "author_score": 1.0,
+                "pdf_available": 1.0,
+                "total": 0.8297
+            },
+            "rank": 3
+        },
+        {
+            "title": "Gorilla in our midst: An online behavioral experiment builder",
+            "abstract": "Behavioral researchers are increasingly conducting their studies online, to gain access to large and diverse samples that would be difficult to get in a laboratory environment. However, there are technical access barriers to building experiments online, and web browsers can present problems for consistent timing—an important issue with reaction-time-sensitive measures. For example, to ensure accuracy and test–retest reliability in presentation and response recording, experimenters need a working knowledge of programming languages such as JavaScript. We review some of the previous and current tools for online behavioral research, as well as how well they address the issues of usability and timing. We then present the Gorilla Experiment Builder (gorilla.sc), a fully tooled experiment authoring and deployment platform, designed to resolve many timing issues and make reliable online experimentation open and accessible to a wider range of technical abilities. To demonstrate the platform’s aptitude for accessible, reliable, and scalable research, we administered a task with a range of participant groups (primary school children and adults), settings (without supervision, at home, and under supervision, in both schools and public engagement events), equipment (participant’s own computer, computer supplied by the researcher), and connection types (personal internet connection, mobile phone 3G/4G). We used a simplified flanker task taken from the attentional network task (Rueda, Posner, & Rothbart, 2004). We replicated the “conflict network” effect in all these populations, demonstrating the platform’s capability to run reaction-time-sensitive experiments. Unresolved limitations of running experiments online are then discussed, along with potential solutions and some future features of the platform.",
+            "authors": [
+                "A. Anwyl-Irvine",
+                "Jessica Massonnié",
+                "A. Flitton",
+                "N. Kirkham",
+                "Jo K. Evershed"
+            ],
+            "year": 2018,
+            "citation_count": 1403,
+            "influential_citation_count": 34,
+            "paper_id": "2d07ef6b6e6aebf3d7e99a77b82bf902d84ec929",
+            "url": "https://www.semanticscholar.org/paper/2d07ef6b6e6aebf3d7e99a77b82bf902d84ec929",
+            "pdf_url": "https://discovery.ucl.ac.uk/10086544/8/Massonnie%20VoR%20Anwyl-Irvine2019_Article_GorillaInOurMidstAnOnlineBehav.pdf",
+            "publication_date": "2018-10-13T00:00:00",
+            "venue": "Behavior Research Methods",
+            "publication_types": [
+                "JournalArticle",
+                "Review"
+            ],
+            "external_ids": {
+                "MAG": "3101219482",
+                "PubMedCentral": "7005094",
+                "DOI": "10.1101/438242",
+                "CorpusId": 129943491,
+                "PubMed": "31016684"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.856,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.28,
+                "citations": 1.0,
+                "author_score": 1.0,
+                "pdf_available": 1.0,
+                "total": 0.856
+            },
+            "rank": 2
+        },
+        {
+            "title": "Emergency remote teaching in higher education: mapping the first global online semester",
+            "abstract": "Due to the Covid-19 pandemic that spread globally in 2020, higher education courses were subsequently offered in fully remote, online formats. A plethora of primary studies began investigating a range of topics exploring teaching and learning in higher education, particularly during the initial semester. In order to provide an overview and initial understanding of this emerging research field, a systematic mapping review was conducted that collates and describes the characteristics of 282 primary empirical studies. Findings reveal that research was carried out mostly descriptively and cross-sectionally, focusing predominantly on undergraduate students and their perceptions of teaching and learning during the pandemic. Studies originate from a broad range of countries, are overwhelmingly published open access, and largely focused on the fields of Health & Welfare and Natural Sciences, Mathematics & Statistics. Educational technology used for emergency remote teaching are most often synchronous collaborative tools, used in combination with text-based tools. The findings are discussed against pre-pandemic research on educational technology use in higher education teaching and learning, and perspectives for further research are provided.",
+            "authors": [
+                "Melissa Bond",
+                "S. Bedenlier",
+                "Victoria I. Marín",
+                "M. Händel"
+            ],
+            "year": 2021,
+            "citation_count": 283,
+            "influential_citation_count": 19,
+            "paper_id": "73e0aac4497ec68adba870f8baf7b8e6a36ad02b",
+            "url": "https://www.semanticscholar.org/paper/73e0aac4497ec68adba870f8baf7b8e6a36ad02b",
+            "pdf_url": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-021-00282-x",
+            "publication_date": "2021-08-30T00:00:00",
+            "venue": "International Journal of Educational Technology in Higher Education",
+            "publication_types": [
+                "Review",
+                "JournalArticle"
+            ],
+            "external_ids": {
+                "PubMedCentral": "8403509",
+                "DOI": "10.1186/s41239-021-00282-x",
+                "CorpusId": 237358105,
+                "PubMed": "34778537"
+            },
+            "pdf_available": true,
+            "ranking_score": 0.8644,
+            "score_breakdown": {
+                "relevance": 1.0,
+                "recency": 0.55,
+                "citations": 0.8177,
+                "author_score": 1.0,
+                "pdf_available": 1.0,
+                "total": 0.8644
+            },
+            "rank": 1
+        }
+    ]
+}

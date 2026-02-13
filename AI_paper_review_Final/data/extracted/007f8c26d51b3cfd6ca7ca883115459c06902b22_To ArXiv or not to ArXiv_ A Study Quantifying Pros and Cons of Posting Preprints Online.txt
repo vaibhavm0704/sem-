@@ -1,0 +1,1106 @@
+To ArXiv or not to ArXiv:
+A Study Quantifying Pros and Cons of Posting Preprints Online
+Charvi Rastogi∗1, Ivan Stelmakh∗1, Xinwei Shen2, Marina Meila3, Federico Echenique4,
+Shuchi Chawla5 and Nihar B. Shah1
+1Carnegie Mellon University
+2Hong Kong University of Science and Technology
+3University of Washington
+4California Institute of Technology
+5University of Texas at Austin
+Abstract
+Double-blind conferences have engaged in debates over whether to allow authors to post their papers
+online on arXiv or elsewhere during the review process. Independently, some authors of research papers
+face the dilemma of whether to put their papers on arXiv due to its pros and cons. We conduct a study to
+substantiate this debate and dilemma via quantitative measurements. Specifically, we conducted surveys
+of reviewers in two top-tier double-blind computer science conferences—ICML 2021 (5361 submissions
+and 4699 reviewers) and EC 2021 (498 submissions and 190 reviewers). Our three main findings are
+as follows. First, more than a third of the reviewers self-report searching online for a paper they are
+assigned to review. Second, conference policies restricting authors from publicising their work on social
+media or posting preprints before the review process may have only limited effectiveness in maintaining
+anonymity. Third, outside the review process, we find that preprints from better-ranked institutions
+experience a very small increase in visibility compared to preprints from other institutions.
+1
+Introduction
+Across academic disciplines, peer review is used to decide on the outcome of manuscripts submitted for
+publication. Single-blind reviewing used to be the predominant method in peer review, where the authors’
+identities are revealed to the reviewer in the submitted paper. However, several studies have found various
+biases in single-blind reviewing. These include bias pertaining to affiliations or fame of authors (Blank,
+1991; Sun et al., 2021; Manzoor & Shah, 2021), bias pertaining to gender of authors (Rossiter, 1993; Budden
+et al., 2008; Knobloch-Westerwick et al., 2013; Roberts & Verhoef, 2016), and others (Link, 1998; Snodgrass,
+2006; Tomkins et al., 2017). These works span several fields of science and study the effect of revealing the
+authors’ identities to the reviewer through both observational studies and randomized control trials. These
+biases are further exacerbated due to the widespread prevalence of the Matthew effect—rich get richer and
+poor get poorer—in academia (Merton, 1968; Squazzoni & Claudio, 2012; Thorngate & Chowdhury, 2013).
+Biases based on authors’ identities in peer review, coupled with the Matthew effect, can have far-reaching
+consequences on researchers’ career trajectories.
+As a result, many peer-review processes have moved to double-blind reviewing, where authors’ names and
+other identifiers are removed from the submitted papers. Ideally, in a double-blind review process, neither
+the authors nor the reviewers of any papers are aware of each others’ identity. However, a challenge for
+ensuring that reviews are truly double-blind is the exponential growth in the trend of posting papers online
+before review (Xie et al., 2021). Increasingly, authors post their preprints on online publishing websites
+∗indicates equal contribution.
+1
+arXiv:2203.17259v4  [cs.DL]  30 Dec 2025
+
+such as arXiv and SSRN and publicize their work on social media platforms. The conventional publication
+route via peer review is infamously long and time-consuming, and online preprint-publishing venues provide
+a platform for sharing research with the community usually without delays. Not only does this help science
+move ahead faster, but it also helps researchers avoid being “scooped”. However, the increase in popularity
+of making papers publicly available—with author identities—before or during the review process, has led to
+the dilution of double-blinding in peer review. For instance, the American Economic Association, the flagship
+journal in economics, dropped double-blinding in their reviewing process citing its limited effectiveness in
+maintaining anonymity. The availability of preprints online presents a challenge in double-blind reviewing,
+which could lead to biased evaluations for papers based on their authors’ identities, similar to single-blind
+reviewing.
+This dilution has led several double-blind peer-review venues to debate whether authors should be allowed
+to post their submissions on the Internet, before or during the review process. For instance, top-tier machine
+learning conferences such as NeurIPS and ICML do not prohibit posting online. On the other hand, the
+Association of Computational Linguistics (ACL) had introduced a policy in 2018 (repealed in January 2024)
+for its conferences in which authors were prohibited from posting their papers on the Internet starting a month
+before the paper submission deadline till the end of the review process. The Conference on Computer Vision
+and Pattern Recognition (CVPR) has banned the advertisement of submissions on social media platforms
+for the same time period, since 2021. Some venues are stricter, for example, the IEEE Communication
+Letters and IEEE International Conference on Computer Communications (INFOCOMM) disallows posting
+preprints to online publishing venues before acceptance.
+Independently, authors who perceive they may be at a disadvantage in the review process if their identity
+is revealed face a dilemma regarding posting their work online. On one hand, if they post preprints online,
+they are at risk of de-anonymization in the review process, if their reviewer searches for their paper online.
+Past research suggests that if such de-anonymization happens, reviewers may get biased by the author
+identity, with the bias being especially harmful for authors from less prestigious organizations. On the other
+hand, if they choose to not post their papers online before the review process, they stand to lose out on
+viewership and publicity for their papers.
+It is thus important to quantify the consequences of posting preprints online to (i) enable an evidence-
+based debate over conference policies, and (ii) help authors make informed decisions about posting preprints
+online. In our work, we conduct a large-scale survey-based study in conjunction with the review process of
+two top-tier publication venues in computer science that have double-blind reviewing: the 2021 International
+Conference on Machine Learning (ICML 2021) and the 2021 ACM Conference on Economics and Computa-
+tion (EC 2021).1 Specifically, we design and conduct experiments aimed at answering the following research
+questions:
+(Q1) What fraction of reviewers, who had not seen the paper they were reviewing before the review process,
+deliberately search for the paper on the Internet during the review process?
+(Q2) What are the trends in posting preprints online and the visibility enjoyed by these preprints? Conse-
+quently, what are their implications for conference policies concerning posting submissions online?
+(Q3) Given a preprint is posted online, what is the causal effect of the rank of the authors’ affiliations on
+the visibility of a preprint to its target audience?
+Our work can help inform authors’ choices of posting preprints as well as enable evidence-based debates and
+decisions on conference policies. Our results also inform conference policies with data-driven insights, that
+were previously primarily driven by opinions and anecdotal evidence.
+Finally, we list the main findings and recommendations from our research study and analysis:
+• [Q1] Searching for paper online
+– More than a third of survey respondents self-report searching for their assigned papers online.
+– In double-blind review processes, reviewers should be explicitly instructed to not search for their
+assigned papers on the Internet.
+1In Computer Science, conferences are typically the terminal publication venue and are typically ranked at par or higher
+than journals. Full papers are reviewed in computer science conferences, and their publication has archival value.
+2
+
+• [Q2] Trends and visibility of preprints
+– On average, authors posting preprints online receive viewership from 8% of relevant researchers in
+ICML and 20% in EC before the conclusion of the review process.
+– Certain conferences ban posting preprints a month before the submission deadline. In ICML and EC
+(which did not have such a ban), more than 50% of preprints posted online where posted before the
+one month period, and these enjoyed a visibility of 8.6% and 18% respectively.
+– Conference policies designed towards banning authors from publicising their work on social media
+or posting preprints before the review process may have only limited effectiveness in maintaining
+anonymity.
+• [Q3] Authors’ affiliations and visiblity
+– For posted preprints online, authors from lower-ranked institutions experience only a very small
+reduction in visibility compared to authors from top-ranked institutions, 0.02 in ICML and 0.04 in
+EC when measuring visibility on a scale of 0 to 1. This suggests that the benefits of posting preprints
+online are nearly comparable for both groups.
+2
+Related work
+Surveys of reviewers.
+Several studies survey reviewers to obtain insights into reviewer perceptions and
+practices. Nobarany et al. (2016) surveyed reviewers in the field of human-computer interaction to gain a
+better understanding of their motivations for reviewing. They found that encouraging high-quality research,
+giving back to the research community, and finding out about new research were the top general motivations
+for reviewing.
+Along similar lines, Tite & Schroter (2007) surveyed reviewers in biomedical journals to
+understand why peer reviewers decline to review. Among the respondents, they found the most important
+factor to be conflict with other workload.
+Resnik et al. (2008) conducted an anonymous survey of researchers at a government research institution
+concerning their perceptions about ethical problems with journal peer review. They found that the most
+common ethical problem experienced by the respondents was incompetent review. Additionally, 6.8% re-
+spondents mentioned that a reviewer breached the confidentiality of their article without permission. This
+survey focused on the respondents’ perception, and not on the actual frequency of breach of confidentiality.
+In another survey, by Martinson et al. (2005), 4.7% authors self-reported publishing the same data or results
+in more than one publication. Fanelli (2009) provides a systematic review and meta analysis of surveys on
+scientific misconduct including falsification and fabrication of data and other questionable research practices.
+Goues et al. (2018) surveyed reviewers in three double-blind conferences to investigate the effectiveness
+of anonymization of submitted papers. In their experiment, reviewers were asked to guess the authors of the
+papers assigned to them. Out of all reviews, 70%-86% of the reviews did not have any author guess. Here,
+absence of a guess could imply that the reviewer did not have a guess or they did not wish to answer the
+question. Among the reviews containing guesses, 72%-85% guessed at least one author correctly.
+Analyzing papers posted versus not posted on arXiv. Bharadhwaj et al. (2020) aim to analyse the risk of
+selective de-anonymization through an observational study based on open review data from the International
+Conference on Learning Representations (ICLR). The analysis quantifies the risk of de-anonymization by
+computing the correlation between papers’ acceptance rates and their authors’ reputations separately for
+papers posted and not posted online during the review process. This approach however is hindered by the
+confounder that the outcomes of the analysis may not necessarily be due to de-anonymization of papers
+posted on arXiv, but could be a result of higher quality papers being selectively posted on arXiv by famous
+authors. Moreover, it is not clear how the paper draws conclusions based on the analysis presented therein.
+Our supporting analysis overlaps with the investigation of Bharadhwaj et al. (2020): we also investigate the
+correlation between papers’ acceptance rates and their authors’ associated ranking in order to support our
+main analysis and to account for confounding by selective posting by higher-ranked authors.
+Aman (2014) investigate possible benefits of publishing preprints on arXiv in Quantitative Biology,
+wherein they measure and compare the citations received by papers posted on arXiv and those received
+by papers not posted on arXiv. A similar confounder arises here that a positive result could be a false alarm
+3
+
+due to higher quality papers being selectively posted on arXiv by authors. Along similar lines, Feldman et al.
+(2018) investigate the benefits of publishing preprints on arXiv selectively for papers that were accepted for
+publication in top-tier CS conferences. They find that one year after acceptance, papers that were published
+on arXiv before the review process have 65% more citations than papers posted on arXiv after acceptance.
+The true paper quality is a confounder in this analysis as well.
+In our work, we quantify the risk of de-anonymization by directly studying reviewer behaviour regarding
+searching online for their assigned papers. We quantify the effects of publishing preprints online by measuring
+their visibility using a survey-based experiment querying reviewers whether they had seen a paper before.
+Studies on peer review in computer science. Our study is conducted in two top-tier computer science
+conferences and contributes to a growing list of studies on peer review in computer science. Lawrence &
+Cortes (2014); Beygelzimer et al. (2021) quantify the (in)consistencies of acceptance decisions on papers.
+Several papers (Madden & DeWitt, 2006; Tung, 2006; Tomkins et al., 2017; Manzoor & Shah, 2021) study
+biases due to single-blind reviewing. Shah et al. (2018) study several aspects of the NeurIPS 2016 peer-
+review process. Stelmakh et al. (2021c) study biases arising if reviewers know that a paper was previously
+rejected. Stelmakh et al. (2021b) study a pipeline for getting new reviewers into the review pool. Stelmakh
+et al. (2020) study herding in discussions. Stelmakh et al. (2022) study citation bias in peer review. A
+number of recent works (Charlin & Zemel, 2013; Stelmakh et al., 2021a; Kobren et al., 2019; Jecmen et al.,
+2020; Noothigattu et al., 2021) have designed algorithms that are used in the peer-review process of various
+computer science conferences. See Shah (2021) for an overview of such studies and computational tools to
+improve peer review.
+3
+Experiment design
+We now outline the design of the experiment that we conducted to investigate the research questions in this
+work. In this section, we introduce the two computer science conferences ICML 2021 and EC 2021 that
+formed the venues for our investigation, and provide details regarding the research questions posed in this
+work in the context of these two conferences and the experiments conducted therein.
+Experiment setting.
+The study was conducted in the peer-review process of two conferences:
+• ICML 2021 International Conference on Machine Learning is a flagship machine learning conference.
+ICML is a large conference with 5361 submissions and 4699 reviewers in its 2021 edition.
+• EC 2021 ACM Conference on Economics and Computation is the top conference at the intersection of
+Computer Science and Economics. EC is a relatively smaller conference with 498 submissions and 190
+reviewers in its 2021 edition.
+Importantly, the peer-review process in both conferences, ICML and EC, is organized in a double-blind
+manner, defined as follows. In a double-blind peer-review process, the identity of all the authors is
+removed from the submitted papers. No part of the authors’ identity, including their names, affiliations,
+and seniority, is available to the reviewers through the review process. At the same time, no part of the
+reviewers’ identity is made available to the authors through the review process.
+We now formally define some terminology used in the research questions: Q1, Q2, and Q3, and following
+each definition we provide the procedure used to capture it in data in our experiments.
+3.1
+Definitions and experiment design for Q1
+The research question Q1 focuses on the fraction of reviewers who deliberately search for their assigned paper
+on the Internet during the conference review process. To measure this number we surveyed the reviewers
+in ICML 2021, and separately the reviewers in EC 2021. Importantly, as reviewers may not be comfortable
+answering questions about deliberately breaking the double-blindness of the review process, we designed the
+survey to be anonymous. At the same time, it is useful to note that neither of these two conferences explicitly
+had any guidelines for reviewers on (not) searching for their assigned paper online. We used the Condorcet
+Internet Voting Service (CIVS) (Myers, 2003), a widely used service to conduct secure and anonymous
+surveys. Further, we took some steps to prevent our survey from spurious responses (e.g., multiple responses
+4
+
+from the same reviewer). For this, in EC, we generated a unique link for each reviewer that accepted only
+one response. In ICML we generated a link that allowed only one response per IP address and shared it
+with reviewers asking them to avoid sharing this link with anyone.2 The survey form was sent out to the
+reviewers via CIVS after the initial reviews were submitted. In the e-mail, the reviewers were invited to
+participate in a one-question survey on the consequences of publishing preprints online. The survey form
+contained the following question:
+“During the review process, did you search for any of your assigned papers on the Internet?”
+with two possible options: Yes and No. The respondents had to choose exactly one of the two options. To
+ensure that the survey focused on reviewers deliberately searching for their assigned papers, right after the
+question text, we provided additional text: “Accidental discovery of a paper on the Internet (e.g., through
+searching for related works) does not count as a positive case for this question. Answer Yes only if you tried
+to find an assigned paper itself on the Internet.”
+Following the conclusion of the survey, CIVS combined the individual responses, while maintaining
+anonymity, and provided the total number of Yes and No responses received.
+The average number of
+Yes responses in each conferences was used as the estimate of the value sought in research question Q1.
+3.2
+Definitions and experiment design for Q2 and Q3
+Research questions Q2 and Q3 both focus on the visibility of a paper available on the Internet before the
+review process, and trends therein. In what follows, we explicitly define the terms used in Q2 and Q3 in
+the context of our experiments—preprint, rank associated with a paper, target audience of a paper, and
+visibility of a preprint—and our approach to measuring them.
+Preprint.
+To study the visibility of papers released on the Internet before publication, we checked whether
+each of the papers submitted to the conference was available online.
+Specifically, for EC, we manually
+searched for all submitted papers to establish their presence online. On the other hand, for ICML, owing
+to its large size, we checked whether a submitted paper was available on arXiv (arxiv.org). ArXiv is the
+predominant platform for pre-prints in machine learning; hence we used availability on arXiv as a proxy
+indicator of a paper’s availability on the Internet.
+Rank associated with a paper.
+The rank of an author’s affiliation is a measure of author’s prestige that,
+in turn, is transferred to the author’s paper. In this term we refer to this rank as ‘the rank associated with a
+paper’ or ‘the rank of the authors’ affiliations’. We determine the rank of affiliations in ICML and EC based
+on prominently available rankings of institutions in the respective research communities. Specifically, in
+ICML, we rank (with ties) each institution based on the number of papers published in the ICML conference
+in the preceding year (2020) with at least one author from that institution (Ivanov, 2020). On the other hand,
+since EC is at the intersection of two fields, economics and computation, we merge three rankings—the QS
+ranking for computer science (QS, 2021a), the QS ranking for economics and econometrics (QS, 2021b), and
+the CS ranking for economics and computation (CSRankings, 2021)—by taking the best available rank for
+each institution to get our ranking of institutions submitting to EC. By convention, better ranks, representing
+more renowned institutions, are represented by lower numbers; the top-ranked institution for each conference
+has rank 1. Finally, we define the rank of a paper as the rank of the best-ranked affiliation among the authors
+of that paper. Due to ties in rankings, we have 37 unique rank values across all the papers in ICML 2021,
+and 66 unique rank values across all the papers in EC 2021.
+Paper’s target audience.
+For any paper, we define its target audience as members of the research
+community that share similar research interests as that of the paper. In each conference, a ‘similarity score’
+is computed between each paper-reviewer pair, which is then used to assign papers to reviewers. We used
+the same similarity score to determine the target audience of a paper (among the set of reviewers in the
+conference). We describe the exact process for target audience selection in EC and ICML.
+2The difference in procedures between EC and ICML is due to a change in the CIVS policy that was implemented between
+the two surveys.
+5
+
+In EC, the number of papers posted online before the end of the review process was small. To increase
+the total number of paper-reviewer pairs where the paper was posted online and the reviewer shared similar
+research interests with the paper, we created a new paper-reviewer assignment. For the new paper-reviewer
+assignment, for each paper we considered at most 8 members of the reviewing committee that satisfied the
+following constraints as its target audience—(1) they submitted a positive bid for the paper indicating shared
+interest, (2) they are not reviewing the given paper.
+In ICML, a large number of papers were posted online before the end of the review process. So, we did
+not create a separate paper-reviewer assignment for surveying reviewers. Instead, in ICML, we consider a
+paper’s reviewers as its target audience and queried the reviewers about having seen it, directly through the
+reviewer response form.
+Paper’s visibility.
+We define the visibility of a paper to a member of its target audience as a binary variable
+which is 1 if that person has seen this paper outside of reviewing contexts, and 0 otherwise. Visibility, as
+defined here, includes reviewers becoming aware of a paper through preprint servers or other platforms such
+as social media, research seminars and workshops. On the other hand, visibility does not include reviewers
+finding a paper during the review process (e.g., visibility does not include a reviewer discovering an assigned
+paper by deliberate search or accidentally while searching for references).
+We designed a survey-based experiment to measure visibility as follows. For each paper, we identified
+some reviewers as its target audience. Using a survey with multiple choice questions, we asked the identified
+reviewers if they had seen the papers before outside of reviewing contexts. We describe the remaining details
+of the survey separately for EC 2021 and ICML 2021 in the rest of the section, due to differences in their
+implementation.
+In EC 2021, reviewers were queried about a set of papers that they were not assigned to review, using a
+separate optional survey form that was emailed to them by the program chairs after the rebuttal phase and
+before the announcement of paper decisions. Each reviewer was shown the title of five papers and asked to
+answer the following question for each paper:
+“Have you come across this paper earlier, outside of reviewing contexts?”
+In the survey form, we provided examples of reviewing contexts as “reviewing the paper in any venue, or
+seeing it in the bidding phase, or finding it during a literature search regarding another paper you were
+reviewing.” The question had multiple choices enumerated next and the reviewer could select more than one
+choice.
+(a) I have NOT seen this paper before / I have only seen the paper in reviewing contexts
+(b) I saw it on a preprint server like arXiv or SSRN
+(c) I saw a talk/poster announcement or attended a talk/poster on it
+(d) I saw it on social media (e.g., Twitter)
+(e) I have seen it previously outside of reviewing contexts (but somewhere else or don’t remember where)
+(f) I’m not sure
+If respondents selected one or more options from (b), (c), (d) and (e), we set the visibility to 1, and if
+they selected option (a), we set the visibility to 0. We did not use the response in our analysis, if the reviewer
+did not respond or only chose option (f).
+In ICML 2021, we added a two-part question in the reviewer response form corresponding to the research
+question Q2. Each reviewer was required to answer either Yes or No to the following question for the paper
+they were reviewing:
+“Do you believe you know the identities of the paper authors? If yes, please tell us how.”
+For the second part of the question a reviewer could select more than one choice and the choices are listed
+here:
+6
+
+EC 2021
+ICML 2021
+1
+# Reviewers
+190
+4699
+2
+# Survey Respondents
+97
+753
+3
+# Survey respondents who said they searched for their assigned paper online
+41
+269
+4
+% Survey respondents who said they searched for their assigned paper online
+42%
+36%
+Table 1: Outcome of survey for research question Q1.
+(a) I was aware of this work before I was assigned to review it.
+(b) I discovered the authors unintentionally while searching web for related work during reviewing of this
+paper
+(c) I guessed rather than discovered whose submission it is because I am very familiar with ongoing work in
+this area
+(d) I first became aware of this work from a seminar announcement, Archiv announcement or another insti-
+tutional source
+(e) I first became aware of this work from a social media or press posting by the authors
+(f) I first became aware of this work from a social media or press posting by other researchers or groups (e.g.
+a ML blog or twitter stream)
+If they responded Yes to the first part, and selected one or more options among (a), (d), (e) and (f) for
+the second part, then we set the visibility to 1, otherwise to 0.
+4
+Analysis and results
+We now describe the analysis of the data collected to address the research question.
+For each research
+question, the analysis is followed by the results obtained. Importantly, our analysis is the same for the data
+collected from ICML 2021 and EC 2021 unless mentioned otherwise.
+4.1
+Q1: Fraction of reviewers deliberately searching for their assigned paper
+For Q1, we directly report the numbers obtained from CIVS regarding the fraction of reviewers who searched
+for their assigned papers online in the respective conference. Table 1 provides the results of the survey for
+research question Q1. The percentage of reviewers that responded to the anonymous survey for Q1 is 16%
+(753 out of 4699) in ICML and 51% (97 out of 190) in EC. While the coverage of the pool of reviewers
+is small in ICML (16%), the number of responses obtained is large (753). As shown in Table 1, the main
+observation is that, in both conferences, at least a third of the Q1 survey respondents self-report deliberately
+searching for their assigned paper on the Internet. There is substantial difference between ICML and EC in
+terms of the response rate as well as the fraction of Yes responses received, however, the current data cannot
+provide explanations for these differences.
+4.2
+Q2: Statistics associated with preprints posted online
+Research question Q2 concerns the trends of posting preprints online and the visibility enjoyed by these
+preprints. To measure the visibility enjoyed by a preprint, we take for each preprint the average over all
+responses received in the visibility survey described in Section 3.2. This survey had a response rate of 100%
+in ICML, while EC had a response rate of 55.8%. Recall that the while the survey question for Q2 was a
+mandatory part of the ICML reviewer response form, it was asked as a part of an optional survey in EC.
+Under Q2, we first discuss the general trends observed in posting preprints online, followed by observations
+concerning different preprint policies designed for maintaining double-anonymity in peer review.
+7
+
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0
+10
+20
+30
+Ranking order
+Smoothed indicator for posting online
+(a) ICML 2021
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0
+20
+40
+60
+Ranking order
+Smoothed indicator for posting online
+(b) EC 2021
+Figure 1: For papers submitted to the respective conferences, we plot the indicator for paper being posted online
+before the end of the review process against papers’ associated rank, with smoothing. On the x-axis, we order papers
+by their ranks (i.e., paper with the best rank gets order 1, paper with the second best rank gets order 2, and so
+on). The range of x-axis is given by the number of unique ranks in the visibility analysis, which may be smaller
+than the total number of unique ranks associated with the papers in the respective conferences. The x-axis range
+is 37 in Figure 1a and 40 in Figure 1b due to ties in rankings used. On the y-axis, smoothed indicator for posting
+online lies in [0, 1]. We use locally estimated smoothing to get the smoothed indicator for posting online across ranks,
+shown by the solid line, and a 95% confidence interval, shown by the grey region. We use local linear regression for
+smoothing (Cleveland & Loader, 1996)
+.
+4.2.1
+Trends in posting preprints online and visibility
+To supplement the survey data, we gathered information about when the preprints in the conferences were
+posted online by scraping the Internet both programmatically and manually as needed. In Table 2, we see
+that there were a total of 5361 and 498 papers submitted to ICML 2021 and EC 2021 respectively, out of
+which 1934 and 183 were posted online before the end of the review process respectively. Thus, we see that
+about 37% of the papers submitted were available online.
+We investigate whether the pool of papers posted online before the review process is significantly different,
+in terms of their rank profile. Specifically, we compute the correlation (Kendall’s Tau-b) between a binary
+value indicating whether a submitted paper was posted online before the start of the review process, and
+the paper’s associated rank. We flip the sign of the statistic with respect to the rank variable. There is a
+positive correlation between a paper’s associated rank and whether it was posted online before the review
+process in both ICML and EC of 0.12 (p < 10−5) and 0.09 (p = 0.01) respectively. This suggests that the
+authors from higher-ranked institutions are more likely to post their papers online before the review process.
+In Figure 1 we provide visualization to interpret the correlation between ranking and uploading behaviour.
+Next, based on results from the visibility survey, we learn that the mean visibility in ICML 2021 is 8.36%
+and that in EC 2021 is 20.5% (refer Table 2, Row 3). This provides an estimate of the fraction of relevant
+researchers in the community viewing preprints available online. Further we note that the mean visibility in
+ICML is considerably smaller than that in EC. This may be attributed to the following reason: The research
+community in EC is smaller and more tight-knit, meaning that there is higher overlap in research interests
+within the members of the community (reviewers). On the other hand, ICML is a large publication venue
+with a more diverse and spread-out research community.
+4.2.2
+One month embargo policy
+To maintain anonymity of submitted papers, many conferences ban authors from posting preprints online for
+some time period before the conclusion of the review process. Notably, in the past, many conferences in the
+field of natural language processing such as NAACL, EMNLP, etc, had a one month embargo period which
+prohibited authors from posting their papers on the Internet starting a month before the paper submission
+deadline till the end of the review process.
+8
+
+EC 2021
+ICML 2021
+1
+# Papers submitted
+498
+5361
+2
+# Papers posted online before conclusion of the review process
+183 (36.7%)
+1934 (36.6%)
+3
+Mean visibility of preprints posted before review process conclusion
+0.21 (92/449)
+0.084 (635/7594)
+4
+# Papers posted online during the one month embargo period
+74
+918
+5
+Mean visibility of preprints posted during the one month embargo period
+0.24 (45/189)
+0.081 (292/3600)
+6
+# Papers posted online prior to the one month embargo period
+109
+1016
+7
+Mean visibility of prepints posted prior to the one month embargo period
+0.18 (47/260)
+0.086 (343/3994)
+8
+p-value for significance of difference in row 5 and row 7
+0.15
+0.45
+Table 2: Rows 1-3 show general statistics regarding preprint uploading behaviour and visibility. Rows 4-8 shows these
+statistics pertaining to the one month embargo policy prohibiting authors from posting preprints online less than a
+month before the paper submission deadline till the conclusion of the review process. In the last row, the two-tailed
+p−value is obtained using Fisher’s exact test.
+To understand the potential effectiveness of such a policy in maintaining anonymity, we use the data
+collected from the visibility survey in ICML 2021 and EC 2021. The quantitative insights observed in the
+data are provided in Table 2. We see that in both ICML and EC there is no significant difference in the
+mean visbility of preprints posted online during the one month embargo period compared to those posted
+prior to that period.
+4.2.3
+Social media ban policy
+Another policy designed to maintain double anonymity, seen in the recent editions of the Conference on
+Computer Vision and Pattern Recognition (CVPR), bans the publicity of preprints on social media websites.
+Recall that the visibility survey described in Section 3.2 captures how reviewers found out about the papers
+that we identified them to belong to the target audience of. We now analyse the responses obtained for this
+question to understand the potential usefulness of the social media ban policy.
+Survey respondents could pick one or more from a list of options which included the option that they
+found a paper on social media. In Table 3 and Table 4 we tally the survey responses in EC and ICML
+respectively. The numbers obtained suggest that a majority of the reviewers learned about the papers from
+preprint servers such as arXiv. On the other hand, only a small proportion of responses mentioned social
+media as the source of their information about the paper. This suggests that social media might only be a
+second order contributor to preprint visibility.
+List of choices for question in visibility survey
+Count
+(a) I have NOT seen this paper before / I have only seen the paper in
+reviewing contexts
+359
+(b) I saw it on a preprint server like arXiv or SSRN
+51
+(c) I saw a talk/poster announcement or attended a talk/poster on it
+22
+(d) I saw it on social media (e.g., Twitter)
+4
+(e) I have seen it previously outside of reviewing contexts
+(but somewhere else or don’t remember where)
+29
+(f) I’m not sure
+24
+Table 3: Set of choices provided to reviewers in EC in visibility survey and the number of times each choice was
+selected in the responses obtained. There were 449 responses in total, out of which 92 responses indicated a visibility
+of 1.
+4.3
+Q3: Effect of the rank associated with a paper on preprint visibility
+We describe our analysis procedure for Q3 on investigating the causal effect of papers’ associated ranking
+via authors’ affiliations on their visibility. Recall that for Q3, we collected survey responses and data about
+papers submitted to ICML and EC that were posted online before the corresponding review process. Since
+9
+
+List of choices for question in visibility survey
+Count
+(a) I was aware of this work before I was assigned to review it.
+373
+(b) I discovered the authors unintentionally while searching web for related
+work during reviewing of this paper
+47
+(c) I guessed rather than discovered whose submission it is because I am very
+familiar with ongoing work in this area.
+28
+(d) I first became aware of this work from a seminar announcement, Archiv
+announcement or another institutional source
+259
+(e) I first became aware of this work from a social media or press posting by
+the authors
+61
+(f) I first became aware of this work from a social media or press posting
+by other researchers or groups (e.g. a ML blog or twitter stream)
+52
+Table 4: Set of choices provided to reviewers in ICML in visibility survey question and the number of times each
+choice was selected in the set of responses considered that self-reported knowing the identities of the paper authors
+outside of reviewing contexts. There were a total of 635 such responses that indicated a visibility of 1. Recall that
+for ICML, we consider the set of responses obtained for submissions that were available as preprints on arXiv. There
+were 1934 such submissions.
+Rank (R)
+Time online (T)
+Posted online (P)
+Visibility (V)
+Quality (Q)
+Figure 2: Graphical causal model illustrating the model assumed in our setting, to analyse the direct effect of “Rank”
+associated with a paper on the “Visibility” enjoyed by the paper as a preprint available on the internet.
+the data is observational, and Q3 aims to identify the causal effect, we setup the problem and describe the
+causal model assumed in our setting in Section 4.3.1 followed by the corresponding analysis procedure in
+Section 4.3.2 and results in Section 4.3.3.
+4.3.1
+Q3 problem setup
+In this section, we set up the causal estimation problem for Q3 and describe the modelling assumptions
+we make.
+To address Q3, we consider all the papers submitted to the respective conferences that were
+posted online before the review process. In other words, the effect estimated would give the effect of papers’
+rank on visibility under the current preprint-posting habits of authors. We formally define the problem
+setup as follows. For any preprint i ∈N+, we have the rank of the authors’ associated affiliation, denoted
+by ri ∈N+, giving the independent variable. Each preprint after being posted online would enjoy some
+viewership from its target audience, this is the dependent variable in our analysis. We measure visibility,
+denoted by vi ∈[0, 1], as a fraction between 0 and 1 where 0 implies no one in the target audience viewed the
+paper. To check if there is advantage provided by the associated institutional ranking on preprint viewership,
+we setup a hypothetical causal experiment as follows.
+First we section the rank associated with a paper into two groups: low and high, such that ranks in group
+‘low’ indicated by r = 0, and those in group ‘high’ indicated by r = 1 (Tomkins et al., 2017). For ICML, we
+draw on Tomkins et al. (2017) (which pertains to a conference in a similar field) to set the ranks in the low
+rank group as those under or equal to 50, and high rank group as those above 50. Meanwhile, for EC, which
+is a smaller conference in a different subfield, to maintain balance between the two groups, we set the rank
+threshold as 10. This yields a number of paper-reviewer pairs in the two groups, where a paper-reviewer
+pair is counted if the reviewer has provided a visibility response for the paper. In ICML, the low rank group
+and the high rank group contain 4936 and 2658 pairs respectively. In EC the low rank group and the high
+rank group contain 269 and 180 pairs respectively.
+10
+
+Next, we define the target estimand for the group r = 0 as E[V0] which is the expected value of the
+visibility enjoyed by a paper if it had a rank sampled uniformly at random from the set of ‘low’ ranks in
+our data, all else remaining the same. Similarly, we have E[V1] giving the expected visibility of a paper if
+it had a rank sampled uniformly at random from the set of ‘high’ ranks. Finally, we measure the average
+treatment effect (ATE) of binarized rank on the visibility of a preprint, denoted by τ, and formalized as
+τ = E
+
+V1
+−E
+
+V0
+.
+(1)
+Here, τ measures the expected difference in visibility for a paper under two different rank settings.
+To identify the effect, Figure 2 shows the graphical causal model assumed in our setting. The model
+contains a paper’s associated rank, the visibility enjoyed by the paper online, and three intermediate factors:
+(1) whether the preprint was posted online, denoted by P; (2) the amount of time for which the preprint
+has been available online, denoted by T; and (3) the objective quality of the paper, denoted by Q. We now
+provide an explanation for this causal model.
+First, the model captures mediation of effect of R on V by the amount of time for which the preprint
+has been available online, denoted by T. For a paper posted online, the amount of time for which it has
+been available on the Internet can affect the visibility of the paper. For instance, papers posted online well
+before the deadline may have higher visibility as compared to papers posted near the deadline. Moreover,
+the time of posting a paper online could vary across institutions ranked differently. Thus, amount of time
+elapsed since posting can be a mediating factor causing indirect effect from R to V. This is represented in
+Figure 2 by the causal pathway between R and V via T.
+Second, in the causal model, we consider the papers not posted online before the review process. For a
+preprint not posted online, we have T = 0, and we do not observe its visibility. However, it is of interest that
+the choice of posting online before or after the review process could vary depending on both the quality of
+the paper as well as the rank of the authors’ affiliations. For instance, authors from lower-ranked institutions
+may refrain from posting preprints online due to the risk of de-anonymization in the review process that
+could negatively influence their reviews. Or, they may selectively post their high quality papers online. This
+is captured in our model by introducing the variable P. In Figure 2, this interaction is captured by the direct
+pathway from R to P and the pathway from R to P via Q.
+Finally, we explain the missing edges in our causal model. In the model, we assume that there is no causal
+link between Q and V, this assumes that the initial viewership achieved by a paper does not get affected by
+its quality. This assumption follows from the observations made in Section 4.2.3. The responses tallied in
+Table 3 and Table 4 indicate that a majority of the reviewers learnt about the preprints they were queried
+about from first hand sources such as arXiv and talk announcements. This finding suggests that on most
+occasions people view a paper (and its authors) before knowing the paper’s quality. Thus, in our model, we
+assume that the role of the quality of the paper in its visibility is absent. To quantify the implications of
+this assumption being false on the ATE, we conducted sensitivity analysis provided in Appendix A.
+Next, we assume that there is no link from P to V since the variable T captures all the information from
+P. There is no causal link from Q to T. Here, we assume that P captures all the information of Q relevant
+to T. Lastly, there is no causal link from Q to R, as the effect of the quality of the published papers on the
+rank of the institution would be slow given the infrequent change in ranks.
+4.3.2
+Effect estimation
+Recall that Q3 considers the papers that were posted online before the review process, which implies P =
+1. Since P is fixed, based on Figure 2, this implies there is no interference from P and Q on the causal
+estimand in (1). In addition, we assume that there is no unmeasured confounding, that is, V0, V1 ⊥⊥R|T.
+Consequently, to estimate τ we account for the role of time in the ATE.
+To account for effect of rank on paper visibility mediated by time of posting, we gathered data on the time
+of posting for all preprints considered. There is ample variation in the time of posting papers online within
+the papers submitted to ICML and EC: some papers were posted right before the review process began while
+some papers were posted two years prior. To factor in the role of time, first we divide the responses into bins
+based on the number of days between the paper being posted online and the deadline for submitting responses
+to the visibility survey. Since similar conference deadlines arrive every three months roughly and the same
+conference recurs every one year, we binned the responses accordingly into three bins. Specifically, if the
+11
+
+EC 2021
+ICML 2021
+1
+# Responses overall
+449
+7594
+2
+# Responses in time bin 1, 2, 3
+159, 233, 57
+3799, 3228, 567
+3
+# Responses with r = 0, 1
+269, 180
+4936, 2658
+4
+ATE of rank on visibility, τ in (2f)
+0.042
+0.024
+5
+95% confidence interval on ATE τ
+[-0.032, 0.118]
+[0.011, 0.036]
+Table 5: Outcome of analysis for research question Q3.
+Recall that for ICML, we consider the set of responses
+obtained for submissions that were available as preprints on arXiv. There were 1934 such submissions. The 95%
+confidence interval is obtained via bootstrapping.
+number of days between the paper being posted online and the survey response is less than 90, it is assigned
+to the first bin, we denote this range as T1. Next if the number of days is between 90 and 365, the response
+is assigned to the second bin, range denoted by T2, and otherwise, the response is assigned to the third bin,
+range denoted by T3. Following this binning, we assume that for papers already posted online belonging to
+some rank group, time of posting does not affect the visibility of papers within the same bin: formally, for
+each r ∈{0, 1}, i ∈{1, 2, 3}, and t1, t2 ∈Ti, we assume E[V|T = t1, R = r] = E[V|T = t2, R = r].
+Consequently, we derive the average treatment effect as:
+τ = E
+
+V1
+−E
+
+V0
+(2a)
+= ET,Q
+
+E
+
+V1|T, Q
+
+−E
+
+V0|T, Q
+
+(2b)
+= ET,Q
+
+E
+
+V1|T, Q, R = 1
+
+−E
+
+V0|T, Q, R = 0
+
+(2c)
+= ET,Q [E [V|T, Q, R = 1] −E [V|T, Q, R = 0]]
+(2d)
+=
+X
+t,q∈{T1∪T2∪T3}⋆{0,1}
+(E[V|R = 1, T = t, Q = q] −E[V|R = 0, T = t, Q = q]) P(T = t, Q = q)
+(2e)
+=
+X
+i,q∈{1,2,3}⋆{0,1}
+(E[V|R = 1, T ∈Ti, Q = q] −E[V|R = 0, T ∈Ti, Q = q]) P(T ∈Ti, Q = q).
+(2f)
+In the above derivation, we go from (2a) to (2b) using the law of iterated expectations, from (2b) to (2c)
+using the assumption of no unmeasured confounding (Vr ⊥⊥R|T, Q) for r ∈{0, 1}. Next, to derive (2d) we
+apply the consistency assumption stating that for r ∈{0, 1}, we have Vr = V if R = r. In (2e), the time
+variable is split up based on the binning approach described above. Finally, (2f) comes from our assumption
+of time not affecting visibility for papers within the same bin. Note that this derivation also assumes that
+P(R = r|T ∈Ti, Q = q) > 0 for all r ∈{0, 1}, i ∈{1, 2, 3}, q ∈{0, 1} for the conditional expectations
+in the derivation to be well-defined. If the 95% confidence interval of the average treatment effect τ does
+not contain zero, it implies that there exists a causal effect of papers’ rank on its visibility. We obtain the
+confidence interval using bootstrapping.
+4.3.3
+Results of Q3
+Table 5 depicts the results of the survey for research question Q3. We received 7594 responses and 449
+responses for the visibility survey in ICML and EC respectively (Row 1). Recall that Q3 investigates the
+causal effect of papers’ associated rank on their visibility, based on the causal model in Figure 2. As shown
+in Table 5 (Row 4 and Row 5), for papers submitted to the respective conference and posted online before
+the review process, we find a very weak positive effect of the papers’ associated rank on their visibility. The
+95% confidence interval around the average treatment effect for ICML does not contain zero, implying its
+statistical significance. Meanwhile, for EC, the ATE is not statistically significant. This may be attributed
+to the small sample size available in EC. Note that the results of the sensitivity analysis conducted for the
+ATE estimation are provided in Appendix A
+Next, to understand the change in visibility enjoyed by preprints based on their associated rank, without
+rank binarization, we provide a visualization in Figure 3 Further, since the survey was optional in EC 2021, we
+12
+
+0.0
+0.1
+0.2
+0.3
+0
+10
+20
+30
+Ranking order
+Smoothed visibility
+(a) ICML 2021
+0.0
+0.1
+0.2
+0.3
+0
+10
+20
+30
+40
+Ranking order
+Smoothed visibility
+(b) EC 2021
+Figure 3: Using responses obtained in visibility survey, we plot the papers’ visibility against papers’ associated rank
+with smoothing. On the x-axis, we have the ranking order as described in Figure 1. On the y-axis, smoothed visibility
+lies in [0, 1]. We use locally estimated smoothing to get the smoothed indicator for posting online across ranks, shown
+by the solid line, and a 95% confidence interval, shown by the grey region.
+analyse the difference between the responders and non-responders. Specifically, we looked at the distribution
+of the seniority of the reviewers that did and did not respond to the survey. We measure the seniority of
+the reviewers based on their reviewing roles, namely, (i) Junior PC member, (ii) Senior PC member, (iii)
+Area Chair, valued according to increasing seniority. Based on this measurement system, we investigated
+the distribution of seniority across the groups of responders and non-responders. We find that there is no
+significant difference between the two groups, with mean seniority given by 1.64 in the non-responders’ group
+and 1.61 in the responders’ group. The difference in the mean (0.03) is much smaller than the standard
+deviation in each group, which is 0.64 and 0.62 respectively.
+5
+Conclusions and limitations
+To improve peer review and scientific publishing in a principled manner, it is important to understand
+the quantitative effects of the policies in place, and design policies in turn based on these quantitative
+measurements. In this work, we design experiments to understand the consequences of posting preprints
+online and related policies in the peer-review process.
+Specifically, this work addresses three questions
+on (Q1) reviewer practices around searching for preprints online, (Q2) current trends in preprint posting
+and their interaction with related peer-review policies, and (Q3) effect of institutional ranking on preprint
+visibility online. We now summarize our findings for each of these questions in order and discuss limitations
+therein.
+Towards Q1, the data collected shows that more than a third of survey respondents self-report deliberately
+searching for their assigned papers online, thereby weakening the effectiveness of author anonymization in
+double-blind peer review. This finding has important implications for authors who perceive they may be at
+a disadvantage in the review process if their identity is revealed, in terms of their decision to post preprints
+online.3
+We discuss some caveats associated with this result.
+The survey corresponding to this finding was
+administered anonymously with a response rate of roughly 16% in ICML 2021 and 50% in EC 2021, which
+brings the possibility of selection bias in the results.
+However, it is relevant to note that our observed
+response rates are reasonably similar to the response rates commonly observed in surveys in peer review
+within the field of Computer Science. For example, an anonymous survey by Rastogi et al. (2024) in the
+UAI 2022 conference received a response rate of roughly 20%. Another survey of reviewers by Nobarany
+et al. (2016) in the 2011 CHI conference, which was opt-in and non-anonymous, had a response rate of 16%.
+3Based on this work, many conferences have now included additional instructions for reviewers disallowing searching for
+assigned papers on the Internet.
+13
+
+Next, it is possible that the observed value of fraction of reviewers that searched for their assigned paper
+online in Table 1 might be an underestimate due to the following reasons: (i) Reviewers who did search
+for their assigned papers online may be more reluctant to respond to our survey for Q1. (ii) As we saw in
+Section 4.2.1, roughly 8% of reviewers in ICML 2021 had already seen their assigned paper before the review
+process began (Table 2 row 3). These reviewers’ response to the Q1 survey would be “no” irrespective of
+what would have happened had they not seen their assigned paper before the review process.
+Under Q2, we study the implications of the various embargo-style policies adopted by double-blind
+venues. These policies largely aim to prohibit authors from posting or advertising their work online for
+certain time periods around the peer-review process. The visibility survey in this study provides statistics
+about the number of preprints posted during and outside the embargo period, the visibility enjoyed by
+these papers, and the way it is achieved.
+These measurements can inform subsequent policy decisions.
+Furthermore, combining the result that more than a third of reviewers search online for their assigned paper,
+and the finding that a majority of the papers posted online were posted before the anonymity period suggests
+that conference policies designed towards banning authors from publicising their work on social media or
+from posting preprints online in a specific period of time before the review process may not be effective in
+maintaining double anonymity, since reviewers may still find these papers online if available. The Q2 survey
+saw a response rate of 100% in ICML 2021 but 55% in EC 2021 giving the possibility of response bias in EC.
+Based on the analysis of Q3, we find evidence to support a weak effect of authors’ affiliations’ ranking
+on the visibility of their papers posted online before the review process. These papers represent the current
+preprint-posting habits of authors. Thus, authors from lower-ranked institutions get slightly less viewership
+for their preprints posted online compared to their counterparts from top-ranked institutions. For Q3, the
+effect size is significant in ICML (zero lies outside the 95% confidence interval on the ATE), but not in EC.
+A possible explanation for the difference is in the method of assigning rankings to institutions, described in
+Section 3.2. For ICML, the rankings used are directly related to past representation of the institutions at
+ICML (Ivanov, 2020). In EC, we used popular rankings of institutions such as QS rankings and CS rankings.
+In this regard, we observe that there is no clear single objective measure for ranking institutions in a research
+area. This leads to many ranking lists that may not agree with each other. Our analysis also suffers from
+this limitation. Another possible explanation for the difference is the small sample size in EC.
+Next, while we try to carefully account for mediation by time of posting in our analysis for Q3, our study
+remains dependent on observational data. Thus, the usual caveat of unaccounted for confounding factors
+applies to our work. For instance, the topic of research may be a confounding factor in the effect of papers’
+rank on visibility: If authors from better-ranked affiliations work more on popular topics compared to others,
+then their papers would be read more widely. This could potentially increase the observed effect.
+Finally, while our work finds dilution of anonymization in double-blind reviewing, any prohibition on
+posting preprints online comes with its own downsides. For instance, consider fields such as Economics
+where journal publication is the norm, which can often imply several years of lag between paper submission
+and publication. Double-blind venues must grapple with the associated trade-offs, and we conclude with a
+couple of suggestions for a better trade-off. First, many conferences, including but not limited to EC 2021
+and ICML 2021, do not have clearly stated policies for reviewers regarding searching for papers online, and
+can clearly state as well as communicate these policies to the reviewers. Second, venues may consider policies
+requiring authors to use a different title and reword the abstract during the review process as compared to
+the versions available online, which may reduce the chances of reviewers discovering the paper or at least
+introduce some ambiguity if a reviewer discovers (a different version of) the paper online. Third, websites such
+as openreview.net support and facilitate posting anonymous preprints online while the articles undergo the
+OpenReview review process. This allows authors to publicise the work anonymously and eventually associate
+the work with their name once the preprint is deanonymised.
+Acknowledgments
+We gratefully acknowledge Tong Zhang, Program co-Chair of ICML 2021 jointly with MM, for his contribu-
+tion in designing the work flow, designing the reviewer questions, facilitating access to relevant summaries
+of anonymized data, supporting the polling of the reviewers as well as for many other helpful discussions
+and interactions, and Hanyu Zhang, Workflow co-Chair jointly with XS for his contributions to the workflow
+14
+
+and many helpful interactions. We thank Andrew Myers and his team for their help with setting up the
+survey on CIVS. Finally, we appreciate the efforts of all reviewers involved in the review process of ICML
+2021 and EC 2021. The experiment was reviewed and approved by an Institutional Review Board. This
+work was supported by NSF CAREER award 1942124. CR was partially supported by a J.P. Morgan AI
+research fellowship.
+References
+Valeria Aman. Is there any measurable benefit in publishing preprints in the arXiv section quantitative
+biology? arXiv preprint arXiv:1411.1955, 2014.
+Alina
+Beygelzimer,
+Yann
+Dauphin,
+Percy
+Liang,
+and
+Jennifer
+Wortman
+Vaughan.
+The
+NeurIPS
+2021
+consistency
+experiment.
+https://blog.neurips.cc/2021/12/08/
+the-neurips-2021-consistency-experiment/, 2021.
+Homanga Bharadhwaj, Dylan Turpin, Animesh Garg, and Ashton Anderson. De-anonymization of authors
+through arXiv submissions during double-blind review. arXiv preprint arXiv:2007.00177, 2020.
+Rebecca M Blank. The Effects of Double-Blind versus Single-Blind Reviewing: Experimental Evidence from
+The American Economic Review. American Economic Review, 81(5):1041–1067, December 1991.
+Amber E. Budden, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, and Christopher J.
+Lortie.
+Double-blind review favours increased representation of female authors.
+Trends in ecology &
+evolution, 23 1:4–6, 2008.
+L. Charlin and R. S. Zemel. The Toronto Paper Matching System: An automated paper-reviewer assignment
+system. In ICML Workshop on Peer Reviewing and Publishing Models, 2013.
+William S. Cleveland and Clive Loader. Smoothing by local regression: Principles and methods. In Wolfgang
+H¨ardle and Michael G. Schimek (eds.), Statistical Theory and Computational Aspects of Smoothing, pp.
+10–49, Heidelberg, 1996. Physica-Verlag HD. ISBN 978-3-642-48425-4.
+CSRankings. Computer Science Rankings: Economics and Computation, 2021. http://csrankings.org/
+#/fromyear/2011/toyear/2021/index?ecom&world [Last Accessed: 10/15/2021].
+Daniele Fanelli. How many scientists fabricate and falsify research? A systematic review and meta-analysis
+of survey data. PloS one, 4(5):e5738, 2009.
+Sergey Feldman, Kyle Lo, and Waleed Ammar. Citation count analysis for papers with preprints. arXiv
+preprint arXiv:1805.05238, 2018.
+Claire Le Goues, Yuriy Brun, Sven Apel, E. Berger, Sarfraz Khurshid, and Yannis Smaragdakis. Effectiveness
+of anonymization in double-blind review. Communications of the ACM, 61:30 – 33, 2018.
+Sergei
+Ivanov.
+ICML
+2020.
+Comprehensive
+analysis
+of
+authors,
+organi-
+zations,
+and
+countries.,
+2020.
+https://medium.com/criteo-engineering/
+icml-2020-comprehensive-analysis-of-authors-organizations-and-countries-c4d1bb847fde
+[Last Accessed: 3/15/2022].
+Steven Jecmen, Hanrui Zhang, Ryan Liu, Nihar B. Shah, Vincent Conitzer, and Fei Fang.
+Mitigating
+manipulation in peer review via randomized reviewer assignments. In NeurIPS, 2020.
+Silvia Knobloch-Westerwick, Carroll J. Glynn, and Michael Huge.
+The Matilda effect in science com-
+munication:
+An experiment on gender bias in publication quality perceptions and collaboration in-
+terest.
+Science Communication, 35(5):603–625, 2013.
+doi: 10.1177/1075547012472684.
+URL https:
+//doi.org/10.1177/1075547012472684.
+Ari Kobren, Barna Saha, and Andrew McCallum. Paper matching with local fairness constraints. In ACM
+KDD, 2019.
+15
+
+N. Lawrence and C. Cortes.
+The NIPS Experiment.
+http://inverseprobability.com/2014/12/16/
+the-nips-experiment, 2014. [Online; accessed 11-June-2018].
+Ann M. Link. US and Non-US Submissions: An Analysis of Reviewer Bias. JAMA, 280(3):246–247, 07 1998.
+ISSN 0098-7484. doi: 10.1001/jama.280.3.246. URL https://doi.org/10.1001/jama.280.3.246.
+Samuel Madden and David DeWitt. Impact of double-blind reviewing on SIGMOD publication rates. ACM
+SIGMOD Record, 35(2):29–32, 2006.
+Emaad Manzoor and Nihar B Shah. Uncovering latent biases in text: Method and application to peer review.
+In AAAI, 2021.
+Brian C Martinson, Melissa S Anderson, and Raymond De Vries. Scientists behaving badly. Nature, 435
+(7043):737–738, 2005.
+Robert K. Merton. The Matthew effect in science. Science, 159(3810):56–63, 1968. doi: 10.1126/science.
+159.3810.56. URL https://www.science.org/doi/abs/10.1126/science.159.3810.56.
+Andrew Myers.
+Condorcet internet voting service.
+https://civs1.civs.us/, 2003.
+[Online; accessed
+March-2021].
+Syavash Nobarany, Kellogg S Booth, and Gary Hsieh. What motivates people to review articles? The case
+of the human-computer interaction community. Journal of the Association for Information Science and
+Technology, 67(6):1358–1371, 2016.
+Ritesh Noothigattu, Nihar Shah, and Ariel Procaccia. Loss functions, axioms, and peer review. Journal of
+Artificial Intelligence Research, 2021.
+QS.
+QS world university rankings by subject 2021:
+Computer Science and Information Systems,
+2021a.
+https://www.topuniversities.com/university-rankings/university-subject-rankings/
+2021/computer-science-information-systems [Last Accessed: 10/15/2021].
+QS.
+QS
+world
+university
+rankings
+by
+subject
+2021:
+Economics
+&
+Econometrics,
+2021b.
+https://www.topuniversities.com/university-rankings/university-subject-rankings/2021/
+economics-econometrics [Last Accessed: 10/15/2021].
+Charvi Rastogi, Xiangchen Song, Zhijing Jin, Ivan Stelmakh, Hal Daum´e III, Kun Zhang, and Nihar B Shah.
+A randomized controlled trial on anonymizing reviewers to each other in peer review discussions. arXiv
+preprint arXiv:2403.01015, 2024.
+David B Resnik, Christina Gutierrez-Ford, and Shyamal Peddada. Perceptions of ethical problems with
+scientific journal peer review: An exploratory study. Science and engineering ethics, 14(3):305–310, 2008.
+Se´an Roberts and Tessa Verhoef. Double-blind reviewing at EvoLang 11 reveals gender bias. Journal of
+Language Evolution, 1:163–167, 07 2016. doi: 10.1093/jole/lzw009.
+Margaret W. Rossiter. The Matilda effect in science. Social Studies of Science, 23(2):325–341, 1993. URL
+http://www.jstor.org/stable/285482.
+Nihar Shah, Behzad Tabibian, Krikamol Muandet, Isabelle Guyon, and Ulrike Von Luxburg. Design and
+analysis of the NIPS 2016 review process. JMLR, 19(1):1913–1946, 2018.
+Nihar B Shah. An overview of challenges, experiments, and computational solutions in peer review. Com-
+munications of the ACM (to appear). Preprint available at http://bit.ly/PeerReviewOverview, July
+2021.
+Richard Snodgrass. Single- versus Double-blind reviewing: An analysis of the literature. SIGMOD Record,
+35:8–21, 09 2006. doi: 10.1145/1168092.1168094.
+16
+
+Flaminio Squazzoni and Gandelli Claudio. Saint Matthew strikes again. An agent-based model of peer review
+and the scientific community structure. Journal of Informetrics, 6:265–27, 04 2012. doi: 10.1016/j.joi.
+2011.12.005,.
+Ivan Stelmakh, Charvi Rastogi, Nihar B Shah, Aarti Singh, and Hal Daum´e III. A large scale randomized
+controlled trial on herding in peer-review discussions. arXiv preprint arXiv:2011.15083, 2020.
+Ivan Stelmakh, Nihar Shah, and Aarti Singh. PeerReview4All: Fair and accurate reviewer assignment in
+peer review. JMLR, 2021a.
+Ivan Stelmakh, Nihar Shah, Aarti Singh, and Hal Daum´e III. A novice-reviewer experiment to address
+scarcity of qualified reviewers in large conferences. In AAAI, 2021b.
+Ivan Stelmakh, Nihar Shah, Aarti Singh, and Hal Daum´e III. Prior and prejudice: The novice reviewers’
+bias against resubmissions in conference peer review. In CSCW, 2021c.
+Ivan Stelmakh, Charvi Rastogi, Ryan Liu, Shuchi Chawla, Federico Echenique, and Nihar B Shah. Cite-
+seeing and reviewing: A study on citation bias in peer review. arXiv preprint arXiv:2203.17239, 2022.
+Mengyi Sun, Jainabou Barry Danfa, and Misha Teplitskiy.
+Does double-blind peer review reduce bias?
+Evidence from a top computer science conference. Journal of the Association for Information Science and
+Technology, 2021.
+Warren Thorngate and Wahida Chowdhury. By the numbers: Track record, flawed reviews, journal space,
+and the fate of talented authors. Advances in Intelligent Systems and Computing, 229, 01 2013. doi:
+10.1007/978-3-642-39829-2 16.
+Leanne Tite and Sara Schroter. Why do peer reviews decline to review? A survey. Journal of epidemiology
+and community health, 61:9–12, 02 2007. doi: 10.1136/jech.2006.049817.
+Andrew Tomkins, Min Zhang, and William Heavlin. Reviewer bias in single- versus double-blind peer review.
+Proceedings of the National Academy of Sciences, 114:201707323, 11 2017. doi: 10.1073/pnas.1707323114.
+Anthony KH Tung. Impact of double blind reviewing on SIGMOD publication: A more detail analysis.
+ACM SIGMOD Record, 35(3):6–7, 2006.
+Boya Xie, Zhihong Shen, and Kuansan Wang. Is preprint the future of science? A thirty year journey of
+online preprint services. ArXiv, abs/2102.09066, 2021.
+A
+Sensitivity analysis
+In this section we provide details and results of the sensitivity analysis conducted for the average treatment
+effect estimated in Section 4.3.2. Specifically, we conducted sensitivity analysis, detailed below, to show
+under what level of strength between R→Q and Q→V does the result in Table 5 change. The sensitivity
+analysis and its results are described next.
+Description of sensitivity analysis conducted.
+Briefly, to understand the role of effect of Quality (Q)
+on Visibility (V) on the effect of Rank (R) on Visibility (V), we simulate Q (as it is unmeasurable in our
+setting) under several modeling assumptions, and then incorporate it in the ATE estimation to see how the
+ATE varies under the different modeling assumptions for Q.
+Step 1. Modeling and simulating Q: We model Q as a binary variable, based on its relationship with R and
+V. For this, we introduce variables x, y, z each in range [0.0, 0.5]. Each value combination of x, y, z
+represents how strongly Q is influenced by R and influences V, as shown in the following modeling
+assumptions:
+(i) P(Q = 1|R = 0, V = 0) = 0.5, (ii) P(Q = 1|R = 0, V = 1) = 0.5 + x, (iii) P(Q = 1|R = 1, V =
+0) = 0.5 + y, (iv) P(Q = 1|R = 1, V = 1) = 0.5 + z.
+17
+
+Step 2. Identifying the modeling assumptions that yield result reversal or invalidation. Specifically, for ICML
+we identify the value of {x, y, z} under which the ATE is not statistically significant. Next for EC, we
+identify the value of {x, y, z} for which the ATE is statistically significantly in the opposite direction
+(compared to the ATE for EC that does not consider interference by Q).
+Results.
+For ICML, we note in Table 6 some values of {x, y, z} for which the corresponding ATE is such
+that its 95% confidence interval contains zero (that is, it is statistically insignificant)
+x
+y
+z
+ATE
+95% confidence interval
+0.05
+0.30
+0.45
+0.01240
+[−0.0006, 0.0252]
+0.10
+0.25
+0.45
+0.01072
+[−0.0024, 0.0237]
+0.10
+0.30
+0.40
+0.01285
+[−0.0009, 0.0257]
+0.20
+0.30
+0.35
+0.01167
+[−0.0024, 0.0254]
+Table 6: ATE and 95% confidence intervals under varying parameters (x, y, z) for sensitivity analysis for ICML.
+For EC, we see that there is no value of {x, y, z} for which ATE is statistically significantly negative. Next,
+we see in Table 7 that for the listed values of {x, y, z} the ATE becomes statistically significantly positive.
+x
+y
+z
+ATE
+95% confidence interval
+0.00
+0.40
+0.00
+0.09728
+[0.0178, 0.1723]
+0.00
+0.40
+0.10
+0.09073
+[0.0074, 0.1700]
+0.00
+0.40
+0.20
+0.08503
+[0.0010, 0.1668]
+0.10
+0.40
+0.00
+0.08428
+[0.0034, 0.1640]
+Table 7: ATE and 95% confidence intervals under varying parameters (x, y, z) for sensitivity analysis for EC.
+Takeaways.
+These results show that the relationship between Q and V has to be quite strong for the
+result to change (i.e. become statistically insignificant) for ICML, this is indicated by the high values of x
+and z which are indicators of the strength of effect of Q on V. Similarly, for EC we see that for the result
+changes for only high values of y (P(Q = 1|R = 1, V = 0) = 0.9) which are unlikely to occur in practice.
+Thus, with this sensitivity analysis, we conclude that our results are robust to confounding by Quality. This
+result is further supported by our finding in EC via survey that 55% of the preprints seen prior to the review
+period were made visible via arXiv.
+18
